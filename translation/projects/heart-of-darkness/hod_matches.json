@@ -1,0 +1,5769 @@
+[
+ {
+  "nick": "Darkness Calls",
+  "guid": "1a7ed6",
+  "id": "1eb91828-d7d4-4640-b7a4-a6d0e3403283",
+  "files": [
+   "1-AfricaisWatching.ed89b6/DarknessCalls.ea2697/DarknessCalls.1a7ed6.json",
+   "2-TotheHeartofCongo.2e72d2/DarknessCalls.ea2697/DarknessCalls.1a7ed6.json",
+   "3-TheAvatarofDarkness.381c0f/DarknessCalls.ea2697/DarknessCalls.1a7ed6.json",
+   "1-AfricaisWatching.ed89b6/DarknessCalls.ea2697/DarknessCalls.3b1053.json",
+   "2-TotheHeartofCongo.2e72d2/DarknessCalls.ea2697/DarknessCalls.3b1053.json",
+   "3-TheAvatarofDarkness.381c0f/DarknessCalls.ea2697/DarknessCalls.3b1053.json",
+   "1-AfricaisWatching.ed89b6/DarknessCalls.ea2697/DarknessCalls.7895cb.json",
+   "2-TotheHeartofCongo.2e72d2/DarknessCalls.ea2697/DarknessCalls.7895cb.json",
+   "3-TheAvatarofDarkness.381c0f/DarknessCalls.ea2697/DarknessCalls.7895cb.json",
+   "1-AfricaisWatching.ed89b6/DarknessCalls.ea2697/DarknessCalls.fc33c6.json",
+   "2-TotheHeartofCongo.2e72d2/DarknessCalls.ea2697/DarknessCalls.fc33c6.json",
+   "3-TheAvatarofDarkness.381c0f/DarknessCalls.ea2697/DarknessCalls.fc33c6.json"
+  ],
+  "face_url": "https://i.imgur.com/WsAtjbs.jpg",
+  "back_url": "https://i.imgur.com/RyeNdmp.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/WsAtjbs.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/RyeNdmp.jpg",
+  "ocr": [
+   1,
+   1,
+   18
+  ],
+  "slot": 1,
+  "folder": "t",
+  "base": 1,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/001-card-b.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/t/001-card-a.webp",
+  "swapped": true,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 27.0
+ },
+ {
+  "nick": "At the Central Station",
+  "guid": "e00008",
+  "id": "4a978285-5eb5-4a57-8347-f9f973a98f28",
+  "files": [
+   "1-AfricaisWatching.ed89b6/AgendaDeck.38dbc2/AttheCentralStation.e00008.json"
+  ],
+  "face_url": "https://i.imgur.com/ZrmQvEC.jpg",
+  "back_url": "https://i.imgur.com/pG9R5ww.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ZrmQvEC.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/pG9R5ww.jpg",
+  "ocr": [
+   2,
+   2,
+   38
+  ],
+  "slot": 2,
+  "folder": "s1",
+  "base": 2,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/002-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/002-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 31.0
+ },
+ {
+  "nick": "Something Strange is Happening",
+  "guid": "e00009",
+  "id": "e6840a34-3164-4658-94ef-6944ce9dbdfe",
+  "files": [
+   "1-AfricaisWatching.ed89b6/AgendaDeck.38dbc2/SomethingStrangeisHappening.e00009.json"
+  ],
+  "face_url": "https://i.imgur.com/XSX4k0R.jpg",
+  "back_url": "https://i.imgur.com/BXeqpFJ.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/XSX4k0R.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/BXeqpFJ.jpg",
+  "ocr": [
+   3,
+   3,
+   38
+  ],
+  "slot": 3,
+  "folder": "s1",
+  "base": 3,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/003-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/003-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.0
+ },
+ {
+  "nick": "The Tension is Rising at the Station",
+  "guid": "e0000a",
+  "id": "8bf52713-5cd6-43fc-a34d-2adf761aa69f",
+  "files": [
+   "1-AfricaisWatching.ed89b6/AgendaDeck.38dbc2/TheTensionisRisingattheStation.e0000a.json"
+  ],
+  "face_url": "https://i.imgur.com/ARM53YW.jpg",
+  "back_url": "https://i.imgur.com/Mqe3qfD.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ARM53YW.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/Mqe3qfD.jpg",
+  "ocr": [
+   4,
+   4,
+   38
+  ],
+  "slot": 4,
+  "folder": "s1",
+  "base": 4,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/004-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/004-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 32.0
+ },
+ {
+  "nick": "Recover the Roi des Belges",
+  "guid": "e0000b",
+  "id": "70e4ca59-1a48-4a4b-8b13-a013e14c25e2",
+  "files": [
+   "1-AfricaisWatching.ed89b6/ActDeckab.519dcb/RecovertheRoidesBelges.e0000b.json"
+  ],
+  "face_url": "https://i.imgur.com/n03iRlV.jpg",
+  "back_url": "https://i.imgur.com/AFU994T.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/n03iRlV.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/AFU994T.jpg",
+  "ocr": [
+   5,
+   5,
+   38
+  ],
+  "slot": 5,
+  "folder": "s1",
+  "base": 5,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/005-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/005-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.5
+ },
+ {
+  "nick": "Refloating the Steamer",
+  "guid": "e0000c",
+  "id": "119086cd-ed05-4b3d-8c59-8010db385c2b",
+  "files": [
+   "1-AfricaisWatching.ed89b6/ActDeckab.519dcb/RefloatingtheSteamer.e0000c.json"
+  ],
+  "face_url": "https://i.imgur.com/JX1kiOm.jpg",
+  "back_url": "https://i.imgur.com/RmIMJE5.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/JX1kiOm.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/RmIMJE5.jpg",
+  "ocr": [
+   6,
+   6,
+   38
+  ],
+  "slot": 6,
+  "folder": "s1",
+  "base": 6,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/006-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/006-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 36.5
+ },
+ {
+  "nick": "In Search of Rivets",
+  "guid": "e0000d",
+  "id": "879596be-0dba-4455-be24-d993fee3eec8",
+  "files": [
+   "1-AfricaisWatching.ed89b6/ActDeckab.519dcb/InSearchofRivets.e0000d.json"
+  ],
+  "face_url": "https://i.imgur.com/0AdVAKb.jpg",
+  "back_url": "https://i.imgur.com/IU1pgYW.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/0AdVAKb.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/IU1pgYW.jpg",
+  "ocr": [
+   7,
+   7,
+   38
+  ],
+  "slot": 7,
+  "folder": "s1",
+  "base": 7,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/007-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/007-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.5
+ },
+ {
+  "nick": "In Search of Information on Kurtz (I)",
+  "guid": "e0000e",
+  "id": "5673c8a6-48a1-4ad3-af14-47e0f55e3923",
+  "files": [
+   "1-AfricaisWatching.ed89b6/ActDeckcd.668279/InSearchofInformationonKurtzI.e0000e.json"
+  ],
+  "face_url": "https://i.imgur.com/f9VeOBO.jpg",
+  "back_url": "https://i.imgur.com/iw53TIC.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/f9VeOBO.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/iw53TIC.jpg",
+  "ocr": [
+   8,
+   8,
+   38
+  ],
+  "slot": 8,
+  "folder": "s1",
+  "base": 8,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/008-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/008-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 45.5
+ },
+ {
+  "nick": "In Search of Information on Kurtz (II)",
+  "guid": "e0000f",
+  "id": "87f765c9-fb32-4a9f-b436-ca1ad4dc0ac6",
+  "files": [
+   "1-AfricaisWatching.ed89b6/ActDeckcd.668279/InSearchofInformationonKurtzII.e0000f.json"
+  ],
+  "face_url": "https://i.imgur.com/ce6zk2t.jpg",
+  "back_url": "https://i.imgur.com/NWTEtzr.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ce6zk2t.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/NWTEtzr.jpg",
+  "ocr": [
+   9,
+   9,
+   38
+  ],
+  "slot": 9,
+  "folder": "s1",
+  "base": 9,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/009-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/009-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 42.5
+ },
+ {
+  "nick": "In Search of Information on Kurtz (III)",
+  "guid": "e00010",
+  "id": "7261a33f-4625-42bf-b1aa-5c30fe24d1f0",
+  "files": [
+   "1-AfricaisWatching.ed89b6/ActDeckcd.668279/InSearchofInformationonKurtzIII.e00010.json"
+  ],
+  "face_url": "https://i.imgur.com/szWfTML.jpg",
+  "back_url": "https://i.imgur.com/s9gi0pI.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/szWfTML.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/s9gi0pI.jpg",
+  "ocr": [
+   10,
+   10,
+   38
+  ],
+  "slot": 10,
+  "folder": "s1",
+  "base": 10,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/010-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/010-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 44.5
+ },
+ {
+  "nick": "Act 1e/f - Fire in the Residential District",
+  "guid": "e00011",
+  "id": "c76fc3d3-0ed2-4267-a79b-8bd080f8985c",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/Act1ef-FireintheResidentialDistrict.e00011.json"
+  ],
+  "face_url": "https://i.imgur.com/s0HnYjt.jpg",
+  "back_url": "https://i.imgur.com/y2lLfR8.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/s0HnYjt.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/y2lLfR8.jpg",
+  "ocr": [
+   11,
+   11,
+   38
+  ],
+  "slot": 11,
+  "folder": "s1",
+  "base": 11,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/011-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/011-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 41.0
+ },
+ {
+  "nick": "Roi des Belges",
+  "guid": "e00014",
+  "id": "0298eddb-b500-4c33-9aeb-2c5b5c9b62bf",
+  "files": [
+   "1-AfricaisWatching.ed89b6/RoidesBelges.e00014.json"
+  ],
+  "face_url": "https://i.imgur.com/Vg0O5uE.jpg",
+  "back_url": "https://i.imgur.com/CXj3SnZ.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Vg0O5uE.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/CXj3SnZ.jpg",
+  "ocr": [
+   12,
+   12,
+   38
+  ],
+  "slot": 12,
+  "folder": "s1",
+  "base": 12,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/012-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/012-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 27.5
+ },
+ {
+  "nick": "Central Station",
+  "guid": "e00015",
+  "id": "14a1c34f-478e-43cd-953d-c4c790212bf7",
+  "files": [
+   "1-AfricaisWatching.ed89b6/CentralStation.e00015.json"
+  ],
+  "face_url": "https://i.imgur.com/bjGszFH.jpg",
+  "back_url": "https://i.imgur.com/Q0LvmGu.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/bjGszFH.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/Q0LvmGu.jpg",
+  "ocr": [
+   13,
+   13,
+   38
+  ],
+  "slot": 13,
+  "folder": "s1",
+  "base": 13,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/013-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/013-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Residential District",
+  "guid": "e00016",
+  "id": "672c36a6-4a45-4777-9a1f-7058ca313c02",
+  "files": [
+   "1-AfricaisWatching.ed89b6/ResidentialDistrict.e00016.json"
+  ],
+  "face_url": "https://i.imgur.com/s31uipw.jpg",
+  "back_url": "https://i.imgur.com/4bDZpnJ.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/s31uipw.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/4bDZpnJ.jpg",
+  "ocr": [
+   14,
+   14,
+   38
+  ],
+  "slot": 14,
+  "folder": "s1",
+  "base": 14,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/014-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/014-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.5
+ },
+ {
+  "nick": "Banks of the Congo River",
+  "guid": "e00017",
+  "id": "8decad7b-6e91-462e-8261-972affb2eab8",
+  "files": [
+   "1-AfricaisWatching.ed89b6/BanksoftheCongoRiver.e00017.json"
+  ],
+  "face_url": "https://i.imgur.com/1HCPGJa.jpg",
+  "back_url": "https://i.imgur.com/Zzy1CtI.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/1HCPGJa.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/Zzy1CtI.jpg",
+  "ocr": [
+   15,
+   15,
+   38
+  ],
+  "slot": 15,
+  "folder": "s1",
+  "base": 15,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/015-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/015-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 34.5
+ },
+ {
+  "nick": "Bush Trail",
+  "guid": "e00018",
+  "id": "4751a618-e4d0-4b61-a759-69dd827201d9",
+  "files": [
+   "1-AfricaisWatching.ed89b6/BushTrail.e00018.json"
+  ],
+  "face_url": "https://i.imgur.com/uZRpEjz.jpg",
+  "back_url": "https://i.imgur.com/v3l3GSB.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/uZRpEjz.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/v3l3GSB.jpg",
+  "ocr": [
+   16,
+   16,
+   38
+  ],
+  "slot": 16,
+  "folder": "s1",
+  "base": 16,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/016-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/016-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 32.0
+ },
+ {
+  "nick": "Savannah",
+  "guid": "e00019",
+  "id": "5e4ccf27-3604-42fb-b462-895fe8d2026c",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/Single-sidedBushlocations.5b94dd/Savannah.e00019.json"
+  ],
+  "face_url": "https://i.imgur.com/VnuDLEy.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/VnuDLEy.jpg",
+  "en_back": null,
+  "ocr": [
+   17,
+   17,
+   38
+  ],
+  "slot": 17,
+  "folder": "s1",
+  "base": 17,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/017-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 13.0
+ },
+ {
+  "nick": "Tributary of the Congo River",
+  "guid": "e0001a",
+  "id": "e48ccaf3-0857-4f6a-a2fb-42351c07ee84",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/Single-sidedBushlocations.5b94dd/TributaryoftheCongoRiver.e0001a.json"
+  ],
+  "face_url": "https://i.imgur.com/QbooXlA.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/QbooXlA.jpg",
+  "en_back": null,
+  "ocr": [
+   18,
+   18,
+   38
+  ],
+  "slot": 18,
+  "folder": "s1",
+  "base": 18,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/018-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 42.5
+ },
+ {
+  "nick": "Equatorial Forest",
+  "guid": "e0001b",
+  "id": "36d1ef91-11e4-43cd-9748-e5da4f1f77cf",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/Single-sidedBushlocations.5b94dd/EquatorialForest.e0001b.json"
+  ],
+  "face_url": "https://i.imgur.com/gx92Zdr.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/gx92Zdr.jpg",
+  "en_back": null,
+  "ocr": [
+   19,
+   19,
+   38
+  ],
+  "slot": 19,
+  "folder": "s1",
+  "base": 19,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/019-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 36.5
+ },
+ {
+  "nick": "Trees of the Dead",
+  "guid": "e0001c",
+  "id": "3d2c746e-8052-40e0-8e02-836607a08272",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/Single-sidedBushlocations.5b94dd/TreesoftheDead.e0001c.json"
+  ],
+  "face_url": "https://i.imgur.com/PdtjLhb.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/PdtjLhb.jpg",
+  "en_back": null,
+  "ocr": [
+   20,
+   20,
+   38
+  ],
+  "slot": 20,
+  "folder": "s1",
+  "base": 20,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/020-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 26.5
+ },
+ {
+  "nick": "Falls",
+  "guid": "e0001d",
+  "id": "76544b5f-0ab9-4ed6-92d3-d53990a67a54",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/Single-sidedBushlocations.5b94dd/Falls.e0001d.json"
+  ],
+  "face_url": "https://i.imgur.com/5qWnCTU.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/5qWnCTU.jpg",
+  "en_back": null,
+  "ocr": [
+   21,
+   21,
+   38
+  ],
+  "slot": 21,
+  "folder": "s1",
+  "base": 21,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/021-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 38.5
+ },
+ {
+  "nick": "Supply of Rivets",
+  "guid": "e0001e",
+  "id": "6af10796-bfd4-4e21-a2b2-b1b20b93a88e",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/StoryAssets.661f7f/SupplyofRivets.e0001e.json"
+  ],
+  "face_url": "https://i.imgur.com/zOpxf3z.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/zOpxf3z.jpg",
+  "en_back": null,
+  "ocr": [
+   22,
+   22,
+   38
+  ],
+  "slot": 22,
+  "folder": "s1",
+  "base": 22,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/022-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 43.0
+ },
+ {
+  "nick": "The Ancestors Have Heard You",
+  "guid": "e0001f",
+  "id": "2fdf811a-0dfe-4073-bc2e-411af6fd7c84",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheAncestorsHaveHeardYou.e0001f.json"
+  ],
+  "face_url": "https://i.imgur.com/yyntMcO.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/yyntMcO.jpg",
+  "en_back": null,
+  "ocr": [
+   23,
+   23,
+   38
+  ],
+  "slot": 23,
+  "folder": "s1",
+  "base": 23,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/023-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 17.0
+ },
+ {
+  "nick": "A Shadow in the Flames",
+  "guid": "e00020",
+  "id": "db1e3e04-4592-460b-b7c0-d9fc1b7ea6ab",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/StoryCards.3e4a16/AShadowintheFlames.e00020.json"
+  ],
+  "face_url": "https://i.imgur.com/w07iBko.jpg",
+  "back_url": "https://i.imgur.com/Dt4qWJP.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/w07iBko.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/Dt4qWJP.jpg",
+  "ocr": [
+   24,
+   24,
+   38
+  ],
+  "slot": 24,
+  "folder": "s1",
+  "base": 24,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/024-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/024-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 22.0
+ },
+ {
+  "nick": "An Old African Wearing White",
+  "guid": "e00021",
+  "id": "251d2edc-0083-45ae-a865-319850dffb0e",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/StoryCards.3e4a16/AnOldAfricanWearingWhite.e00021.json"
+  ],
+  "face_url": "https://i.imgur.com/KsgQwVh.jpg",
+  "back_url": "https://i.imgur.com/PGIDzdt.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/KsgQwVh.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/PGIDzdt.jpg",
+  "ocr": [
+   25,
+   25,
+   38
+  ],
+  "slot": 25,
+  "folder": "s1",
+  "base": 25,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/025-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/025-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 11.0
+ },
+ {
+  "nick": "Insurgent Worker",
+  "guid": "e00022",
+  "id": "13bb224f-5515-48cb-b6e5-ef8db96f3ed1",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/InsurgentWorkers.392162/InsurgentWorker.e00022.json"
+  ],
+  "face_url": "https://i.imgur.com/35xnwBO.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/35xnwBO.jpg",
+  "en_back": null,
+  "ocr": [
+   26,
+   26,
+   38
+  ],
+  "slot": 26,
+  "folder": "s1",
+  "base": 26,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/026-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 39.5
+ },
+ {
+  "nick": "Insurgent Worker",
+  "guid": "e00023",
+  "id": "b078bbe0-b5b2-4007-bbbd-c887042acaba",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/InsurgentWorkers.392162/InsurgentWorker.e00023.json"
+  ],
+  "face_url": "https://i.imgur.com/s3EPFqb.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/s3EPFqb.jpg",
+  "en_back": null,
+  "ocr": [
+   27,
+   27,
+   38
+  ],
+  "slot": 27,
+  "folder": "s1",
+  "base": 26,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/026-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 39.5
+ },
+ {
+  "nick": "Insurgent Worker",
+  "guid": "e00024",
+  "id": "b60414a5-8548-4761-9757-b4c61be26e34",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/InsurgentWorkers.392162/InsurgentWorker.e00024.json"
+  ],
+  "face_url": "https://i.imgur.com/ody5pba.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ody5pba.jpg",
+  "en_back": null,
+  "ocr": [
+   28,
+   28,
+   38
+  ],
+  "slot": 28,
+  "folder": "s1",
+  "base": 26,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/026-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 39.5
+ },
+ {
+  "nick": "Insurgent Worker",
+  "guid": "e00025",
+  "id": "49819e8f-3e63-4409-8736-f67218e2411e",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/InsurgentWorkers.392162/InsurgentWorker.e00025.json"
+  ],
+  "face_url": "https://i.imgur.com/wA6wYpK.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/wA6wYpK.jpg",
+  "en_back": null,
+  "ocr": [
+   29,
+   29,
+   38
+  ],
+  "slot": 29,
+  "folder": "s1",
+  "base": 26,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/026-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 39.5
+ },
+ {
+  "nick": "Supply Disruption",
+  "guid": "e00026",
+  "id": "c8b79d3b-f865-487d-8632-042e04c98791",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/SupplyDisruption.e00026.json"
+  ],
+  "face_url": "https://i.imgur.com/hGeujYq.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/hGeujYq.jpg",
+  "en_back": null,
+  "ocr": [
+   30,
+   30,
+   38
+  ],
+  "slot": 30,
+  "folder": "s1",
+  "base": 30,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/030-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 27.0
+ },
+ {
+  "nick": "Supply Disruption",
+  "guid": "e00027",
+  "id": "643d4517-4160-48e0-8520-aae06991dbdd",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/SupplyDisruption.e00027.json"
+  ],
+  "face_url": "https://i.imgur.com/uVKTSL2.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/uVKTSL2.jpg",
+  "en_back": null,
+  "ocr": [
+   31,
+   31,
+   38
+  ],
+  "slot": 31,
+  "folder": "s1",
+  "base": 30,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/030-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 27.0
+ },
+ {
+  "nick": "Supply Disruption",
+  "guid": "e00028",
+  "id": "09180f18-51ba-4b39-a36d-005452cb9030",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/SupplyDisruption.e00028.json"
+  ],
+  "face_url": "https://i.imgur.com/QCJ5muX.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/QCJ5muX.jpg",
+  "en_back": null,
+  "ocr": [
+   32,
+   32,
+   38
+  ],
+  "slot": 32,
+  "folder": "s1",
+  "base": 30,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/030-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 27.0
+ },
+ {
+  "nick": "Winged Death",
+  "guid": "e00029",
+  "id": "9be0a622-441e-4fe6-b9bf-c5ea849a7653",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/WingedDeath.e00029.json"
+  ],
+  "face_url": "https://i.imgur.com/KEe4sfS.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/KEe4sfS.jpg",
+  "en_back": null,
+  "ocr": [
+   33,
+   33,
+   38
+  ],
+  "slot": 33,
+  "folder": "s1",
+  "base": 33,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/033-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 54.0
+ },
+ {
+  "nick": "Winged Death",
+  "guid": "e0002a",
+  "id": "647f3f50-31c6-4c82-baa0-7f4c3cde7b2a",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/WingedDeath.e0002a.json"
+  ],
+  "face_url": "https://i.imgur.com/rrFwp40.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/rrFwp40.jpg",
+  "en_back": null,
+  "ocr": [
+   34,
+   34,
+   38
+  ],
+  "slot": 34,
+  "folder": "s1",
+  "base": 33,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/033-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 54.0
+ },
+ {
+  "nick": "Winged Death",
+  "guid": "e0002b",
+  "id": "9ee615f9-fc41-4e6b-baca-2dd935557090",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/WingedDeath.e0002b.json"
+  ],
+  "face_url": "https://i.imgur.com/v9V7frv.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/v9V7frv.jpg",
+  "en_back": null,
+  "ocr": [
+   35,
+   35,
+   38
+  ],
+  "slot": 35,
+  "folder": "s1",
+  "base": 33,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/033-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 54.0
+ },
+ {
+  "nick": "Africa is Watching",
+  "guid": "e0002c",
+  "id": "37479bb6-fc44-438e-a719-fc00626982ec",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/AfricaisWatching.e0002c.json"
+  ],
+  "face_url": "https://i.imgur.com/7UtmI84.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/7UtmI84.jpg",
+  "en_back": null,
+  "ocr": [
+   36,
+   36,
+   38
+  ],
+  "slot": 36,
+  "folder": "s1",
+  "base": 36,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/036-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 45.0
+ },
+ {
+  "nick": "Africa is Watching",
+  "guid": "e0002d",
+  "id": "adb9c45a-3f1e-4a76-913c-e34874b90770",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/AfricaisWatching.e0002d.json"
+  ],
+  "face_url": "https://i.imgur.com/328esab.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/328esab.jpg",
+  "en_back": null,
+  "ocr": [
+   37,
+   37,
+   38
+  ],
+  "slot": 37,
+  "folder": "s1",
+  "base": 36,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/036-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 45.0
+ },
+ {
+  "nick": "Africa is Watching",
+  "guid": "e0002e",
+  "id": "93793792-b0c7-4118-9e70-365c18fc5bd8",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/AfricaisWatching.e0002e.json"
+  ],
+  "face_url": "https://i.imgur.com/ay5oJUb.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ay5oJUb.jpg",
+  "en_back": null,
+  "ocr": [
+   38,
+   38,
+   38
+  ],
+  "slot": 38,
+  "folder": "s1",
+  "base": 36,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/036-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 45.0
+ },
+ {
+  "nick": "A Never-Ending Journey",
+  "guid": "e00031",
+  "id": "23725f32-245a-4b95-9607-c0e0eeb44e52",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/ANever-EndingJourney.e00031.json"
+  ],
+  "face_url": "https://i.imgur.com/gTbnj2x.jpg",
+  "back_url": "https://i.imgur.com/6Bw8utq.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/gTbnj2x.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/6Bw8utq.jpg",
+  "ocr": [
+   2,
+   2,
+   55
+  ],
+  "slot": 2,
+  "folder": "s2",
+  "base": 2,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/002-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/002-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 30.5
+ },
+ {
+  "nick": "Along The Congo River",
+  "guid": "e00032",
+  "id": "b6aed654-9cf0-4545-bfc6-947398d25a34",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Act1a-Choose3atrandom.cf4388/AlongTheCongoRiver.e00032.json"
+  ],
+  "face_url": "https://i.imgur.com/FpgpjQK.jpg",
+  "back_url": "https://i.imgur.com/SfOTDkG.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/FpgpjQK.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/SfOTDkG.jpg",
+  "ocr": [
+   3,
+   8,
+   55
+  ],
+  "slot": 3,
+  "folder": "s2",
+  "base": 3,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/003-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/003-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 39.0
+ },
+ {
+  "nick": "Along The Congo River",
+  "guid": "e00033",
+  "id": "d4f90f5a-121b-47f4-a85f-824d6913e8fd",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Act1a-Choose3atrandom.cf4388/AlongTheCongoRiver.e00033.json"
+  ],
+  "face_url": "https://i.imgur.com/lkcvFjO.jpg",
+  "back_url": "https://i.imgur.com/WhTWCw4.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/lkcvFjO.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/WhTWCw4.jpg",
+  "ocr": [
+   3,
+   8,
+   55
+  ],
+  "slot": 4,
+  "folder": "s2",
+  "base": 3,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/003-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/004-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 39.0
+ },
+ {
+  "nick": "Along The Congo River",
+  "guid": "e00034",
+  "id": "ec3c9921-f70d-4611-9c23-33df6423f5d4",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Act1a-Choose3atrandom.cf4388/AlongTheCongoRiver.e00034.json"
+  ],
+  "face_url": "https://i.imgur.com/CAbFQ4e.jpg",
+  "back_url": "https://i.imgur.com/aDsZasx.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/CAbFQ4e.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/aDsZasx.jpg",
+  "ocr": [
+   3,
+   8,
+   55
+  ],
+  "slot": 5,
+  "folder": "s2",
+  "base": 3,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/003-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/005-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 39.0
+ },
+ {
+  "nick": "Along The Congo River",
+  "guid": "e00035",
+  "id": "4bbd0db7-2176-4b74-be25-db789c4cff9a",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Act1a-Choose3atrandom.cf4388/AlongTheCongoRiver.e00035.json"
+  ],
+  "face_url": "https://i.imgur.com/MdOBxJN.jpg",
+  "back_url": "https://i.imgur.com/BogG1zr.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/MdOBxJN.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/BogG1zr.jpg",
+  "ocr": [
+   3,
+   8,
+   55
+  ],
+  "slot": 6,
+  "folder": "s2",
+  "base": 3,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/003-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/006-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 39.0
+ },
+ {
+  "nick": "Along The Congo River",
+  "guid": "e00036",
+  "id": "10302b58-a2e5-43a3-b348-d3e5a76e1a4e",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Act1a-Choose3atrandom.cf4388/AlongTheCongoRiver.e00036.json"
+  ],
+  "face_url": "https://i.imgur.com/Fh2Jg25.jpg",
+  "back_url": "https://i.imgur.com/xyWwVxb.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Fh2Jg25.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/xyWwVxb.jpg",
+  "ocr": [
+   3,
+   8,
+   55
+  ],
+  "slot": 7,
+  "folder": "s2",
+  "base": 3,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/003-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/007-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 39.0
+ },
+ {
+  "nick": "Along The Congo River",
+  "guid": "e00037",
+  "id": "20e69dd4-4470-44ee-9ff9-26f83617c7c3",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Act1a-Choose3atrandom.cf4388/AlongTheCongoRiver.e00037.json"
+  ],
+  "face_url": "https://i.imgur.com/esfZxWc.jpg",
+  "back_url": "https://i.imgur.com/CLOHEs1.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/esfZxWc.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/CLOHEs1.jpg",
+  "ocr": [
+   3,
+   8,
+   55
+  ],
+  "slot": 8,
+  "folder": "s2",
+  "base": 3,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/003-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/008-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 39.0
+ },
+ {
+  "nick": "The Journey Nears its End",
+  "guid": "e00038",
+  "id": "d9dfb266-cb65-4b5c-8380-098df7063008",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/TheJourneyNearsitsEnd.e00038.json"
+  ],
+  "face_url": "https://i.imgur.com/0UhFoyU.jpg",
+  "back_url": "https://i.imgur.com/oie1ONl.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/0UhFoyU.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/oie1ONl.jpg",
+  "ocr": [
+   9,
+   9,
+   55
+  ],
+  "slot": 9,
+  "folder": "s2",
+  "base": 9,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/009-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/009-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 44.0
+ },
+ {
+  "nick": "The Ancestral Medicinal Herb",
+  "guid": "e00039",
+  "id": "76cb8af3-325b-4591-8122-95d02e1afad3",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/TheAncestralMedicinalHerb.e00039.json"
+  ],
+  "face_url": "https://i.imgur.com/7lZzvyk.jpg",
+  "back_url": "https://i.imgur.com/hwtTeDW.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/7lZzvyk.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/hwtTeDW.jpg",
+  "ocr": [
+   10,
+   10,
+   55
+  ],
+  "slot": 10,
+  "folder": "s2",
+  "base": 10,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/010-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/010-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 41.0
+ },
+ {
+  "nick": "Captain's Quarters",
+  "guid": "e0003c",
+  "id": "d1e9ec88-b563-4d6d-bac9-1c6c709fc414",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CaptainsQuarters.e0003c.json"
+  ],
+  "face_url": "https://i.imgur.com/YWdXkbv.jpg",
+  "back_url": "https://i.imgur.com/qjnnFfS.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/YWdXkbv.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/qjnnFfS.jpg",
+  "ocr": [
+   11,
+   11,
+   55
+  ],
+  "slot": 11,
+  "folder": "s2",
+  "base": 11,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/011-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Hold",
+  "guid": "e0003d",
+  "id": "626d0437-5537-45de-b1a1-3b06239e0706",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Hold.e0003d.json"
+  ],
+  "face_url": "https://i.imgur.com/QfzL6qh.jpg",
+  "back_url": "https://i.imgur.com/RZD2bxe.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/QfzL6qh.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/RZD2bxe.jpg",
+  "ocr": [
+   12,
+   12,
+   55
+  ],
+  "slot": 12,
+  "folder": "s2",
+  "base": 12,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/012-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/012-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 29.0
+ },
+ {
+  "nick": "Stern",
+  "guid": "e0003e",
+  "id": "d740dbd9-47c8-46b5-b877-ecbe7eb0bb14",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Stern.e0003e.json"
+  ],
+  "face_url": "https://i.imgur.com/rTI4P4j.jpg",
+  "back_url": "https://i.imgur.com/m5WcouT.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/rTI4P4j.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/m5WcouT.jpg",
+  "ocr": [
+   13,
+   13,
+   55
+  ],
+  "slot": 13,
+  "folder": "s2",
+  "base": 13,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/013-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/013-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 28.0
+ },
+ {
+  "nick": "Bow",
+  "guid": "e0003f",
+  "id": "b3f4529b-8168-45bb-a99a-dcb5bd565411",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Bow.e0003f.json"
+  ],
+  "face_url": "https://i.imgur.com/RK9ET1Y.jpg",
+  "back_url": "https://i.imgur.com/1i4IvV9.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/RK9ET1Y.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/1i4IvV9.jpg",
+  "ocr": [
+   14,
+   14,
+   55
+  ],
+  "slot": 14,
+  "folder": "s2",
+  "base": 14,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/014-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/014-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 19.0
+ },
+ {
+  "nick": "Banks of the Congo River",
+  "guid": "e00040",
+  "id": "6ec870e8-d940-4dae-a30d-af5235fcb0f8",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/BanksoftheCongoRiver.e00040.json"
+  ],
+  "face_url": "https://i.imgur.com/vezn24s.jpg",
+  "back_url": "https://i.imgur.com/SRQKLfE.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/vezn24s.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/SRQKLfE.jpg",
+  "ocr": [
+   15,
+   15,
+   55
+  ],
+  "slot": 15,
+  "folder": "s2",
+  "base": 15,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/015-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/015-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 36.5
+ },
+ {
+  "nick": "Banks of the Congo River",
+  "guid": "e00041",
+  "id": "f977fe38-d70b-43ef-85a6-4cc938db22c0",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/BanksoftheCongoRiver.e00041.json"
+  ],
+  "face_url": "https://i.imgur.com/DMDiNUp.jpg",
+  "back_url": "https://i.imgur.com/2LI71Rk.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/DMDiNUp.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/2LI71Rk.jpg",
+  "ocr": [
+   16,
+   16,
+   55
+  ],
+  "slot": 16,
+  "folder": "s2",
+  "base": 16,
+  "how": "ocr",
+  "back_how": "same-english-back",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/016-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/015-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 40.0
+ },
+ {
+  "nick": "Banks of the Congo River",
+  "guid": "e00042",
+  "id": "d38de63d-c688-4723-949a-0b1a4bf31795",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/BanksoftheCongoRiver.e00042.json"
+  ],
+  "face_url": "https://i.imgur.com/pCh0H5e.jpg",
+  "back_url": "https://i.imgur.com/N9Bbiqf.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/pCh0H5e.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/N9Bbiqf.jpg",
+  "ocr": [
+   17,
+   17,
+   55
+  ],
+  "slot": 17,
+  "folder": "s2",
+  "base": 17,
+  "how": "ocr",
+  "back_how": "same-english-back",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/017-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/015-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 29.0
+ },
+ {
+  "nick": "Abandoned Trading Post",
+  "guid": "e00043",
+  "id": "70c17bc0-0bba-4418-89a9-a1867f75816b",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/AbandonedTradingPost.e00043.json"
+  ],
+  "face_url": "https://i.imgur.com/TV9zzIR.jpg",
+  "back_url": "https://i.imgur.com/axI9mal.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/TV9zzIR.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/axI9mal.jpg",
+  "ocr": [
+   18,
+   18,
+   55
+  ],
+  "slot": 18,
+  "folder": "s2",
+  "base": 18,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/018-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/018-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 26.5
+ },
+ {
+  "nick": "Middle Station",
+  "guid": "e00044",
+  "id": "d688a1a7-c55a-4802-9267-480da6432a1a",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/MiddleStation.e00044.json"
+  ],
+  "face_url": "https://i.imgur.com/RTD625n.jpg",
+  "back_url": "https://i.imgur.com/cqRfC9z.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/RTD625n.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/cqRfC9z.jpg",
+  "ocr": [
+   19,
+   19,
+   55
+  ],
+  "slot": 19,
+  "folder": "s2",
+  "base": 19,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/019-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/019-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 35.5
+ },
+ {
+  "nick": "Savannah",
+  "guid": "e00045",
+  "id": "88f371e1-6cc4-45b9-8962-166a5cc0d750",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/Savannah.e00045.json"
+  ],
+  "face_url": "https://i.imgur.com/bgDhHPJ.jpg",
+  "back_url": "https://i.imgur.com/IziSLmg.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/bgDhHPJ.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/IziSLmg.jpg",
+  "ocr": [
+   20,
+   20,
+   55
+  ],
+  "slot": 20,
+  "folder": "s2",
+  "base": 20,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/020-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/020-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 34.5
+ },
+ {
+  "nick": "Savannah",
+  "guid": "e00046",
+  "id": "0a112982-a82d-4dff-b090-5166aaa45a60",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/Savannah.e00046.json"
+  ],
+  "face_url": "https://i.imgur.com/ImjoLAg.jpg",
+  "back_url": "https://i.imgur.com/A7rEzkD.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ImjoLAg.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/A7rEzkD.jpg",
+  "ocr": [
+   21,
+   21,
+   55
+  ],
+  "slot": 21,
+  "folder": "s2",
+  "base": 21,
+  "how": "ocr",
+  "back_how": "same-english-back",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/021-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/020-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 53.0
+ },
+ {
+  "nick": "Savannah",
+  "guid": "e00047",
+  "id": "8cbc5d1a-484f-4e4a-a218-3d98f3e0e490",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/Savannah.e00047.json"
+  ],
+  "face_url": "https://i.imgur.com/KdQqkAp.jpg",
+  "back_url": "https://i.imgur.com/F1I4jAs.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/KdQqkAp.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/F1I4jAs.jpg",
+  "ocr": [
+   22,
+   22,
+   55
+  ],
+  "slot": 22,
+  "folder": "s2",
+  "base": 22,
+  "how": "ocr",
+  "back_how": "same-english-back",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/022-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/020-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 34.5
+ },
+ {
+  "nick": "Equatorial Forest",
+  "guid": "e00048",
+  "id": "d4cc2872-f413-4065-824c-f108574f9d40",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/EquatorialForest.e00048.json"
+  ],
+  "face_url": "https://i.imgur.com/HzmcxMt.jpg",
+  "back_url": "https://i.imgur.com/9IZPYG8.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/HzmcxMt.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/9IZPYG8.jpg",
+  "ocr": [
+   23,
+   23,
+   55
+  ],
+  "slot": 23,
+  "folder": "s2",
+  "base": 23,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/023-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/023-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 50.5
+ },
+ {
+  "nick": "Equatorial Forest",
+  "guid": "e00049",
+  "id": "fa4bde6d-a3d4-462b-a44f-8a53a2b32b79",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/EquatorialForest.e00049.json"
+  ],
+  "face_url": "https://i.imgur.com/Ovzblp0.jpg",
+  "back_url": "https://i.imgur.com/nGJS4mD.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Ovzblp0.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/nGJS4mD.jpg",
+  "ocr": [
+   24,
+   24,
+   55
+  ],
+  "slot": 24,
+  "folder": "s2",
+  "base": 23,
+  "how": "ocr",
+  "back_how": "same-english-back",
+  "ru_face": null,
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/023-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": null
+ },
+ {
+  "nick": "Equatorial Forest",
+  "guid": "e0004a",
+  "id": "e5f03f5c-4c8e-4bb8-9aee-8b3168f535a5",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/Locations.37924f/EquatorialForest.e0004a.json"
+  ],
+  "face_url": "https://i.imgur.com/MuWsd7t.jpg",
+  "back_url": "https://i.imgur.com/Is9vqhm.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/MuWsd7t.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/Is9vqhm.jpg",
+  "ocr": [
+   25,
+   25,
+   55
+  ],
+  "slot": 25,
+  "folder": "s2",
+  "base": 23,
+  "how": "ocr",
+  "back_how": "same-english-back",
+  "ru_face": null,
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/023-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": null
+ },
+ {
+  "nick": "The Worshippers of Darkness (v. I)",
+  "guid": "e0004b",
+  "id": "16de93dc-3d41-4ae3-b49c-f050bb1ab41a",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/TheWorshippersofDarknessvI.e0004b.json"
+  ],
+  "face_url": "https://i.imgur.com/kWJt7fP.jpg",
+  "back_url": "https://i.imgur.com/cz1xz6C.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/kWJt7fP.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/cz1xz6C.jpg",
+  "ocr": [
+   26,
+   26,
+   55
+  ],
+  "slot": 26,
+  "folder": "s2",
+  "base": 26,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/026-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/026-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.0
+ },
+ {
+  "nick": "The Worshippers of Darkness (v. II)",
+  "guid": "e0004c",
+  "id": "6a78a884-548b-47fb-bc0b-22fe40fa6947",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/TheWorshippersofDarknessvII.e0004c.json"
+  ],
+  "face_url": "https://i.imgur.com/6xZH74B.jpg",
+  "back_url": "https://i.imgur.com/ToRDIjv.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/6xZH74B.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/ToRDIjv.jpg",
+  "ocr": [
+   27,
+   27,
+   55
+  ],
+  "slot": 27,
+  "folder": "s2",
+  "base": 27,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/027-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/027-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 22.0
+ },
+ {
+  "nick": "A Deal That Went Wrong",
+  "guid": "e0004d",
+  "id": "ca754364-8c74-4aaa-a94b-7689aa2f9b28",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/ADealThatWentWrong.e0004d.json"
+  ],
+  "face_url": "https://i.imgur.com/h8Y1IQl.jpg",
+  "back_url": "https://i.imgur.com/q0ncI8P.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/h8Y1IQl.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/q0ncI8P.jpg",
+  "ocr": [
+   28,
+   28,
+   55
+  ],
+  "slot": 28,
+  "folder": "s2",
+  "base": 28,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/028-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/028-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 17.0
+ },
+ {
+  "nick": "A Strange Book",
+  "guid": "e0004e",
+  "id": "96c84784-d539-4486-8361-adf580bf1e8f",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/AStrangeBook.e0004e.json"
+  ],
+  "face_url": "https://i.imgur.com/R6n2EJ4.jpg",
+  "back_url": "https://i.imgur.com/79ZkHWg.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/R6n2EJ4.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/79ZkHWg.jpg",
+  "ocr": [
+   29,
+   29,
+   55
+  ],
+  "slot": 29,
+  "folder": "s2",
+  "base": 29,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/029-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/029-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 22.0
+ },
+ {
+  "nick": "Journal of a Mad Russian",
+  "guid": "e0004f",
+  "id": "632bf029-6417-4779-8ec1-c56b0a5c5771",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/JournalofaMadRussian.e0004f.json"
+  ],
+  "face_url": "https://i.imgur.com/xxcM5jB.jpg",
+  "back_url": "https://i.imgur.com/czSNSah.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/xxcM5jB.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/czSNSah.jpg",
+  "ocr": [
+   30,
+   30,
+   55
+  ],
+  "slot": 30,
+  "folder": "s2",
+  "base": 30,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/030-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/030-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 15.0
+ },
+ {
+  "nick": "Kurtz's Warrior (v. II)",
+  "guid": "e00050",
+  "id": "96f89acc-07d6-48ce-b0ea-5c7b2b566126",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/KurtzsWarriorvII.e00050.json"
+  ],
+  "face_url": "https://i.imgur.com/ZOlcPZh.jpg",
+  "back_url": "https://i.imgur.com/yhZfyYL.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ZOlcPZh.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/yhZfyYL.jpg",
+  "ocr": [
+   31,
+   31,
+   55
+  ],
+  "slot": 31,
+  "folder": "s2",
+  "base": 31,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/031-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/031-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.0
+ },
+ {
+  "nick": "Kurtz's Warrior (v. I)",
+  "guid": "e00051",
+  "id": "d47d7b32-d3c4-4e29-98da-c53893da8646",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/KurtzsWarriorvI.e00051.json"
+  ],
+  "face_url": "https://i.imgur.com/LdCKssm.jpg",
+  "back_url": "https://i.imgur.com/vVjUafy.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/LdCKssm.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/vVjUafy.jpg",
+  "ocr": [
+   32,
+   32,
+   55
+  ],
+  "slot": 32,
+  "folder": "s2",
+  "base": 32,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/032-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/032-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 26.0
+ },
+ {
+  "nick": "Power Struggle",
+  "guid": "e00052",
+  "id": "809e7c94-4ad2-4d8b-9c11-29cca8dcbcd6",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/PowerStruggle.e00052.json"
+  ],
+  "face_url": "https://i.imgur.com/VP2V9FS.jpg",
+  "back_url": "https://i.imgur.com/GOIufAM.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/VP2V9FS.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/GOIufAM.jpg",
+  "ocr": [
+   33,
+   33,
+   55
+  ],
+  "slot": 33,
+  "folder": "s2",
+  "base": 33,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/033-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/033-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 22.0
+ },
+ {
+  "nick": "Chase Through the Forest",
+  "guid": "e00053",
+  "id": "2a5d2a28-a54f-4350-b462-8340f5bf8916",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/ChaseThroughtheForest.e00053.json"
+  ],
+  "face_url": "https://i.imgur.com/J3Hq7Bd.jpg",
+  "back_url": "https://i.imgur.com/RdPTExk.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/J3Hq7Bd.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/RdPTExk.jpg",
+  "ocr": [
+   34,
+   34,
+   55
+  ],
+  "slot": 34,
+  "folder": "s2",
+  "base": 34,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/034-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/034-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 11.0
+ },
+ {
+  "nick": "The Grey City",
+  "guid": "e00054",
+  "id": "a18e93ca-0339-4f1a-a72c-9583455a3786",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CardswithStorybacks.0e8d87/TheGreyCity.e00054.json"
+  ],
+  "face_url": "https://i.imgur.com/VI9AoiK.jpg",
+  "back_url": "https://i.imgur.com/l4rCJAv.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/VI9AoiK.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/l4rCJAv.jpg",
+  "ocr": [
+   35,
+   35,
+   55
+  ],
+  "slot": 35,
+  "folder": "s2",
+  "base": 35,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/035-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/035-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 13.0
+ },
+ {
+  "nick": "Captain Marlow",
+  "guid": "e00055",
+  "id": "7afc6b92-6fd9-4e4b-bda8-5d4013fd9210",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CaptainMarlow.e00055.json"
+  ],
+  "face_url": "https://i.imgur.com/X0L4gSn.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/X0L4gSn.jpg",
+  "en_back": null,
+  "ocr": [
+   36,
+   36,
+   55
+  ],
+  "slot": 36,
+  "folder": "s2",
+  "base": 36,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/036-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 41.5
+ },
+ {
+  "nick": "Cacophony of a Thousand Goats",
+  "guid": "e00056",
+  "id": "50131313-eccf-4ebe-96b4-55b875454c17",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CacophonyofaThousandGoats.e00056.json"
+  ],
+  "face_url": "https://i.imgur.com/gUsAyxR.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/gUsAyxR.jpg",
+  "en_back": null,
+  "ocr": [
+   37,
+   37,
+   55
+  ],
+  "slot": 37,
+  "folder": "s2",
+  "base": 37,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/037-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.0
+ },
+ {
+  "nick": "Mysterious Assailant",
+  "guid": "e00057",
+  "id": "b84e08d1-4e8e-458f-ad4c-ca5ad9ea9ac1",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/MysteriousAssailants.e80c57/MysteriousAssailant.e00057.json"
+  ],
+  "face_url": "https://i.imgur.com/uqcdMVq.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/uqcdMVq.jpg",
+  "en_back": null,
+  "ocr": [
+   38,
+   38,
+   55
+  ],
+  "slot": 38,
+  "folder": "s2",
+  "base": 38,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/038-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 35.0
+ },
+ {
+  "nick": "Mysterious Assailant",
+  "guid": "e00058",
+  "id": "e4f8e9cd-6e07-486f-b03c-17b10e929bb8",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/MysteriousAssailants.e80c57/MysteriousAssailant.e00058.json"
+  ],
+  "face_url": "https://i.imgur.com/VT3A2rI.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/VT3A2rI.jpg",
+  "en_back": null,
+  "ocr": [
+   39,
+   39,
+   55
+  ],
+  "slot": 39,
+  "folder": "s2",
+  "base": 38,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/038-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 35.0
+ },
+ {
+  "nick": "Mysterious Assailant",
+  "guid": "e00059",
+  "id": "46b6f2a0-864e-4af6-ac26-f076c586beba",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/MysteriousAssailants.e80c57/MysteriousAssailant.e00059.json"
+  ],
+  "face_url": "https://i.imgur.com/81la8VR.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/81la8VR.jpg",
+  "en_back": null,
+  "ocr": [
+   40,
+   40,
+   55
+  ],
+  "slot": 40,
+  "folder": "s2",
+  "base": 38,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/038-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 35.0
+ },
+ {
+  "nick": "Mysterious Assailant",
+  "guid": "e0005a",
+  "id": "c34cf014-9782-48c7-9a3a-4b354464db9b",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/MysteriousAssailants.e80c57/MysteriousAssailant.e0005a.json"
+  ],
+  "face_url": "https://i.imgur.com/I6LGHAW.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/I6LGHAW.jpg",
+  "en_back": null,
+  "ocr": [
+   41,
+   41,
+   55
+  ],
+  "slot": 41,
+  "folder": "s2",
+  "base": 38,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/038-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 35.0
+ },
+ {
+  "nick": "Jani La Mfalme",
+  "guid": "e0005b",
+  "id": "23835281-4788-498f-8daf-f7072ccfc3e3",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/JaniLaMfalme.e0005b.json"
+  ],
+  "face_url": "https://i.imgur.com/tcBJrcJ.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/tcBJrcJ.jpg",
+  "en_back": null,
+  "ocr": [
+   42,
+   42,
+   55
+  ],
+  "slot": 42,
+  "folder": "s2",
+  "base": 42,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/042-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 52.5
+ },
+ {
+  "nick": "Jani La Mfalme",
+  "guid": "e0005c",
+  "id": "76d4cdff-23cc-4f98-ac9b-94a4dd06f6e2",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/JaniLaMfalme.e0005c.json"
+  ],
+  "face_url": "https://i.imgur.com/jDlhxiT.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/jDlhxiT.jpg",
+  "en_back": null,
+  "ocr": [
+   43,
+   43,
+   55
+  ],
+  "slot": 43,
+  "folder": "s2",
+  "base": 42,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/042-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 52.5
+ },
+ {
+  "nick": "Labyrinthine Overgrowth",
+  "guid": "e0005d",
+  "id": "38abab97-ef19-42b3-9438-fd02832030ca",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/LabyrinthineOvergrowth.e0005d.json"
+  ],
+  "face_url": "https://i.imgur.com/vasAlfa.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/vasAlfa.jpg",
+  "en_back": null,
+  "ocr": [
+   44,
+   44,
+   55
+  ],
+  "slot": 44,
+  "folder": "s2",
+  "base": 44,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/044-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.0
+ },
+ {
+  "nick": "Labyrinthine Overgrowth",
+  "guid": "e0005e",
+  "id": "ed22f674-c395-4b2f-8ffb-e11421b893ac",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/LabyrinthineOvergrowth.e0005e.json"
+  ],
+  "face_url": "https://i.imgur.com/ux2qkx5.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ux2qkx5.jpg",
+  "en_back": null,
+  "ocr": [
+   45,
+   45,
+   55
+  ],
+  "slot": 45,
+  "folder": "s2",
+  "base": 44,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/044-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.0
+ },
+ {
+  "nick": "Labyrinthine Overgrowth",
+  "guid": "e0005f",
+  "id": "4bbe8c71-88da-4483-8f45-895e39eab17d",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/LabyrinthineOvergrowth.e0005f.json"
+  ],
+  "face_url": "https://i.imgur.com/NCFt02a.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/NCFt02a.jpg",
+  "en_back": null,
+  "ocr": [
+   46,
+   46,
+   55
+  ],
+  "slot": 46,
+  "folder": "s2",
+  "base": 44,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/044-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.0
+ },
+ {
+  "nick": "Giant Ticks",
+  "guid": "e00060",
+  "id": "894a5131-8949-420f-8ad2-4bc230c5a436",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/GiantTicks.e00060.json"
+  ],
+  "face_url": "https://i.imgur.com/ZPqnf31.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ZPqnf31.jpg",
+  "en_back": null,
+  "ocr": [
+   47,
+   47,
+   55
+  ],
+  "slot": 47,
+  "folder": "s2",
+  "base": 47,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/047-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 44.5
+ },
+ {
+  "nick": "Giant Ticks",
+  "guid": "e00061",
+  "id": "258aaaec-b0fc-4155-9642-db0f6c43c1f2",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/GiantTicks.e00061.json"
+  ],
+  "face_url": "https://i.imgur.com/641tnoa.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/641tnoa.jpg",
+  "en_back": null,
+  "ocr": [
+   48,
+   48,
+   55
+  ],
+  "slot": 48,
+  "folder": "s2",
+  "base": 47,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/047-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 44.5
+ },
+ {
+  "nick": "Giant Ticks",
+  "guid": "e00062",
+  "id": "94285cbd-7bd2-48d1-bdb3-f253d5c1f354",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/GiantTicks.e00062.json"
+  ],
+  "face_url": "https://i.imgur.com/ctxVrwK.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ctxVrwK.jpg",
+  "en_back": null,
+  "ocr": [
+   49,
+   49,
+   55
+  ],
+  "slot": 49,
+  "folder": "s2",
+  "base": 47,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/047-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 44.5
+ },
+ {
+  "nick": "Restless Crew",
+  "guid": "e00063",
+  "id": "ffe77a50-6680-4627-93cb-95a5508a4fa4",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/RestlessCrew.e00063.json"
+  ],
+  "face_url": "https://i.imgur.com/bapImCa.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/bapImCa.jpg",
+  "en_back": null,
+  "ocr": [
+   50,
+   50,
+   55
+  ],
+  "slot": 50,
+  "folder": "s2",
+  "base": 50,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/050-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 55.0
+ },
+ {
+  "nick": "Restless Crew",
+  "guid": "e00064",
+  "id": "70b4cd74-0b2b-4153-ac90-3cfbb8f709de",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/RestlessCrew.e00064.json"
+  ],
+  "face_url": "https://i.imgur.com/JsE1osS.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/JsE1osS.jpg",
+  "en_back": null,
+  "ocr": [
+   51,
+   51,
+   55
+  ],
+  "slot": 51,
+  "folder": "s2",
+  "base": 50,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/050-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 55.0
+ },
+ {
+  "nick": "Restless Crew",
+  "guid": "e00065",
+  "id": "6a2d55f3-382b-4972-ae38-5bfea8b5f64a",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/RestlessCrew.e00065.json"
+  ],
+  "face_url": "https://i.imgur.com/K9KJe3p.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/K9KJe3p.jpg",
+  "en_back": null,
+  "ocr": [
+   52,
+   52,
+   55
+  ],
+  "slot": 52,
+  "folder": "s2",
+  "base": 50,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/050-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 55.0
+ },
+ {
+  "nick": "Ritual of the Black Sun",
+  "guid": "e00066",
+  "id": "258d9d2b-ffa4-4f39-a81e-471cc021265d",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/RitualoftheBlackSun.e00066.json"
+  ],
+  "face_url": "https://i.imgur.com/idawpL8.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/idawpL8.jpg",
+  "en_back": null,
+  "ocr": [
+   53,
+   53,
+   55
+  ],
+  "slot": 53,
+  "folder": "s2",
+  "base": 53,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/053-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.0
+ },
+ {
+  "nick": "Ritual of the Black Sun",
+  "guid": "e00067",
+  "id": "8b85fd97-6b1b-4ca3-9b42-b8d7a6e79321",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/RitualoftheBlackSun.e00067.json"
+  ],
+  "face_url": "https://i.imgur.com/Y7L5pHF.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Y7L5pHF.jpg",
+  "en_back": null,
+  "ocr": [
+   54,
+   54,
+   55
+  ],
+  "slot": 54,
+  "folder": "s2",
+  "base": 53,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/053-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.0
+ },
+ {
+  "nick": "Ritual of the Black Sun",
+  "guid": "e00068",
+  "id": "cc247882-70eb-43da-acf7-c50fa0cfdeb5",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/EncounterDeck.a4b687/RitualoftheBlackSun.e00068.json"
+  ],
+  "face_url": "https://i.imgur.com/su4jI98.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/su4jI98.jpg",
+  "en_back": null,
+  "ocr": [
+   55,
+   55,
+   55
+  ],
+  "slot": 55,
+  "folder": "s2",
+  "base": 53,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/053-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.0
+ },
+ {
+  "nick": "Attack in the Fog",
+  "guid": "e0006b",
+  "id": "8fd41fc8-37c4-4424-b014-5fffc066da7b",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/AgendaDeck.1eee20/AttackintheFog.e0006b.json"
+  ],
+  "face_url": "https://i.imgur.com/UVsda4i.jpg",
+  "back_url": "https://i.imgur.com/vzFbiVR.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/UVsda4i.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/vzFbiVR.jpg",
+  "ocr": [
+   2,
+   2,
+   65
+  ],
+  "slot": 2,
+  "folder": "s3",
+  "base": 2,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/002-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/002-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 19.0
+ },
+ {
+  "nick": "The Darkness of the Congo (I)",
+  "guid": "e0006c",
+  "id": "5005e57f-bd7e-41ca-bf24-76f928b89e01",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/AgendaDeck.1eee20/TheDarknessoftheCongoI.e0006c.json"
+  ],
+  "face_url": "https://i.imgur.com/nZPMwEr.jpg",
+  "back_url": "https://i.imgur.com/fNc3h21.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/nZPMwEr.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/fNc3h21.jpg",
+  "ocr": [
+   3,
+   3,
+   65
+  ],
+  "slot": 3,
+  "folder": "s3",
+  "base": 3,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/003-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/003-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 19.0
+ },
+ {
+  "nick": "The Darkness of the Congo (II)",
+  "guid": "e0006d",
+  "id": "00917414-ba4d-4537-a234-66a8eee1a4ce",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/AgendaDeck.1eee20/TheDarknessoftheCongoII.e0006d.json"
+  ],
+  "face_url": "https://i.imgur.com/h74AN87.jpg",
+  "back_url": "https://i.imgur.com/I6ZzGLX.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/h74AN87.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/I6ZzGLX.jpg",
+  "ocr": [
+   4,
+   4,
+   65
+  ],
+  "slot": 4,
+  "folder": "s3",
+  "base": 4,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/004-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/004-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 20.0
+ },
+ {
+  "nick": "The Darkness of the Congo (III)",
+  "guid": "e0006e",
+  "id": "8ac208bb-4a66-40ba-94a5-b2ece35a5217",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/AgendaDeck.1eee20/TheDarknessoftheCongoIII.e0006e.json"
+  ],
+  "face_url": "https://i.imgur.com/loPHRTN.jpg",
+  "back_url": "https://i.imgur.com/1aw8z0k.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/loPHRTN.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/1aw8z0k.jpg",
+  "ocr": [
+   5,
+   5,
+   65
+  ],
+  "slot": 5,
+  "folder": "s3",
+  "base": 5,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/005-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/005-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 18.0
+ },
+ {
+  "nick": "The Darkness Possesses Kurtz",
+  "guid": "e0006f",
+  "id": "f2965680-9528-4cf4-8595-eff9a66c0b6a",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/AgendaDeck.1eee20/TheDarknessPossessesKurtz.e0006f.json"
+  ],
+  "face_url": "https://i.imgur.com/hW24sOw.jpg",
+  "back_url": "https://i.imgur.com/2hSe15h.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/hW24sOw.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/2hSe15h.jpg",
+  "ocr": [
+   6,
+   6,
+   65
+  ],
+  "slot": 6,
+  "folder": "s3",
+  "base": 6,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/006-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/006-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 18.0
+ },
+ {
+  "nick": "The Avatar of Darkness",
+  "guid": "e00070",
+  "id": "1d273051-f7da-49ef-8adc-07c76676a054",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/AgendaDeck.1eee20/TheAvatarofDarkness.e00070.json"
+  ],
+  "face_url": "https://i.imgur.com/vC4KUw1.jpg",
+  "back_url": "https://i.imgur.com/pYGBVpD.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/vC4KUw1.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/pYGBVpD.jpg",
+  "ocr": [
+   7,
+   7,
+   65
+  ],
+  "slot": 7,
+  "folder": "s3",
+  "base": 7,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/007-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/007-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 23.0
+ },
+ {
+  "nick": "Kurtz Awaits You",
+  "guid": "e00072",
+  "id": "656f39ba-0342-47db-94b8-de061ce798e0",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act12ab.09dc55/KurtzAwaitsYou.e00072.json"
+  ],
+  "face_url": "https://i.imgur.com/8hHln2V.jpg",
+  "back_url": "https://i.imgur.com/wB3nkJk.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/8hHln2V.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/wB3nkJk.jpg",
+  "ocr": [
+   9,
+   9,
+   65
+  ],
+  "slot": 9,
+  "folder": "s3",
+  "base": 9,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/009-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/009-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Discussion with Kurtz",
+  "guid": "e00073",
+  "id": "e0170b43-ef72-41a4-b58b-e283bd0b8de6",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act3ab-remove4.02b356/DiscussionwithKurtz.e00073.json"
+  ],
+  "face_url": "https://i.imgur.com/ToiIR5C.jpg",
+  "back_url": "https://i.imgur.com/I0Uhmne.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ToiIR5C.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/I0Uhmne.jpg",
+  "ocr": [
+   10,
+   16,
+   65
+  ],
+  "slot": 10,
+  "folder": "s3",
+  "base": 11,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/011-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 0,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Discussion with Kurtz",
+  "guid": "e00074",
+  "id": "a11e34ef-cad9-4be0-9ad0-c89cf552edf2",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act3ab-remove4.02b356/DiscussionwithKurtz.e00074.json"
+  ],
+  "face_url": "https://i.imgur.com/Uodmgzh.jpg",
+  "back_url": "https://i.imgur.com/0uHKxXW.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Uodmgzh.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/0uHKxXW.jpg",
+  "ocr": [
+   10,
+   16,
+   65
+  ],
+  "slot": 11,
+  "folder": "s3",
+  "base": 11,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/011-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/011-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Discussion with Kurtz",
+  "guid": "e00075",
+  "id": "7daa3739-a002-4f18-a6e2-04d9ca6a6da9",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act3ab-remove4.02b356/DiscussionwithKurtz.e00075.json"
+  ],
+  "face_url": "https://i.imgur.com/pOMPeh6.jpg",
+  "back_url": "https://i.imgur.com/R6nBo1a.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/pOMPeh6.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/R6nBo1a.jpg",
+  "ocr": [
+   10,
+   16,
+   65
+  ],
+  "slot": 12,
+  "folder": "s3",
+  "base": 11,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/011-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/012-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Discussion with Kurtz",
+  "guid": "e00076",
+  "id": "abe8dee6-29ba-4987-ae99-fe90f86a3108",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act3ab-remove4.02b356/DiscussionwithKurtz.e00076.json"
+  ],
+  "face_url": "https://i.imgur.com/fG3Vj95.jpg",
+  "back_url": "https://i.imgur.com/IdmHXqL.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/fG3Vj95.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/IdmHXqL.jpg",
+  "ocr": [
+   10,
+   16,
+   65
+  ],
+  "slot": 13,
+  "folder": "s3",
+  "base": 11,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/011-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/013-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Discussion with Kurtz",
+  "guid": "e00077",
+  "id": "1090c9e4-0287-4eb7-b482-b9246a991e58",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act3ab-remove4.02b356/DiscussionwithKurtz.e00077.json"
+  ],
+  "face_url": "https://i.imgur.com/edGGUne.jpg",
+  "back_url": "https://i.imgur.com/Pu2llSj.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/edGGUne.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/Pu2llSj.jpg",
+  "ocr": [
+   10,
+   16,
+   65
+  ],
+  "slot": 14,
+  "folder": "s3",
+  "base": 11,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/011-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/014-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Discussion with Kurtz",
+  "guid": "e00078",
+  "id": "39f8ec01-d6bd-49ed-b02a-6869efc671f3",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act3ab-remove4.02b356/DiscussionwithKurtz.e00078.json"
+  ],
+  "face_url": "https://i.imgur.com/ompWvnH.jpg",
+  "back_url": "https://i.imgur.com/D7PigTW.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ompWvnH.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/D7PigTW.jpg",
+  "ocr": [
+   10,
+   16,
+   65
+  ],
+  "slot": 15,
+  "folder": "s3",
+  "base": 11,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/011-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/015-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Discussion with Kurtz",
+  "guid": "e00079",
+  "id": "5835502b-71fa-4a74-8db4-91b568e1842a",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act3ab-remove4.02b356/DiscussionwithKurtz.e00079.json"
+  ],
+  "face_url": "https://i.imgur.com/sLJfvBc.jpg",
+  "back_url": "https://i.imgur.com/3TO5ABO.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/sLJfvBc.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/3TO5ABO.jpg",
+  "ocr": [
+   10,
+   16,
+   65
+  ],
+  "slot": 16,
+  "folder": "s3",
+  "base": 11,
+  "how": "ocr",
+  "back_how": "slot",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/011-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/016-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Kurtz's Decision",
+  "guid": "e0007a",
+  "id": "e0973db5-0695-4b37-9573-d05d604b779c",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/ActDeckab.0174b4/KurtzsDecision.e0007a.json"
+  ],
+  "face_url": "https://i.imgur.com/nnyvtwR.jpg",
+  "back_url": "https://i.imgur.com/Aaj2P8F.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/nnyvtwR.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/Aaj2P8F.jpg",
+  "ocr": [
+   17,
+   17,
+   65
+  ],
+  "slot": 17,
+  "folder": "s3",
+  "base": 17,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/017-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/017-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 22.5
+ },
+ {
+  "nick": "In Pursuit of Kurtz",
+  "guid": "e0007b",
+  "id": "21ee4a21-13ef-4c1f-9ee3-dc769d5464e5",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/ActDeckab.0174b4/InPursuitofKurtz.e0007b.json"
+  ],
+  "face_url": "https://i.imgur.com/CAntTER.jpg",
+  "back_url": "https://i.imgur.com/awW2r4G.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/CAntTER.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/awW2r4G.jpg",
+  "ocr": [
+   18,
+   18,
+   65
+  ],
+  "slot": 18,
+  "folder": "s3",
+  "base": 18,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/018-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/018-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 26.5
+ },
+ {
+  "nick": "One Soul Battles Another",
+  "guid": "e0007c",
+  "id": "825a7871-fd82-4414-bec1-a2c856caa352",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/ActDeckab.0174b4/OneSoulBattlesAnother.e0007c.json"
+  ],
+  "face_url": "https://i.imgur.com/6grcBBx.jpg",
+  "back_url": "https://i.imgur.com/cmCezEo.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/6grcBBx.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/cmCezEo.jpg",
+  "ocr": [
+   19,
+   19,
+   65
+  ],
+  "slot": 19,
+  "folder": "s3",
+  "base": 19,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/019-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/019-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 24.5
+ },
+ {
+  "nick": "Facing the Darkness",
+  "guid": "e0007d",
+  "id": "3b43a309-7a07-4ef7-89c1-4ce22670cad4",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/ActDeckab.0174b4/FacingtheDarkness.e0007d.json"
+  ],
+  "face_url": "https://i.imgur.com/wOjSM0b.jpg",
+  "back_url": "https://i.imgur.com/W4I656Y.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/wOjSM0b.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/W4I656Y.jpg",
+  "ocr": [
+   20,
+   20,
+   65
+  ],
+  "slot": 20,
+  "folder": "s3",
+  "base": 20,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/020-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/020-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 22.5
+ },
+ {
+  "nick": "Conversation with the Harlequin (I)",
+  "guid": "e0007e",
+  "id": "59e98415-3105-4759-9ab1-5954dee604f1",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/ActDeckcd.944834/ConversationwiththeHarlequinI.e0007e.json"
+  ],
+  "face_url": "https://i.imgur.com/mJhqw1a.jpg",
+  "back_url": "https://i.imgur.com/n1VhesL.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/mJhqw1a.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/n1VhesL.jpg",
+  "ocr": [
+   21,
+   21,
+   65
+  ],
+  "slot": 21,
+  "folder": "s3",
+  "base": 21,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/021-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/021-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 19.5
+ },
+ {
+  "nick": "Conversation with the Harlequin (II)",
+  "guid": "e0007f",
+  "id": "1745fdc3-9c1e-4050-9577-134ad8b0da75",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/ActDeckcd.944834/ConversationwiththeHarlequinII.e0007f.json"
+  ],
+  "face_url": "https://i.imgur.com/4SLjzNY.jpg",
+  "back_url": "https://i.imgur.com/NLYgeyp.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/4SLjzNY.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/NLYgeyp.jpg",
+  "ocr": [
+   22,
+   22,
+   65
+  ],
+  "slot": 22,
+  "folder": "s3",
+  "base": 22,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/022-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/022-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 21.5
+ },
+ {
+  "nick": "Conversation with the Harlequin (III)",
+  "guid": "e00080",
+  "id": "fe93362a-1bfa-407e-9075-cb776e5ef472",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/ActDeckcd.944834/ConversationwiththeHarlequinIII.e00080.json"
+  ],
+  "face_url": "https://i.imgur.com/QvxNSzZ.jpg",
+  "back_url": "https://i.imgur.com/x9I3dYz.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/QvxNSzZ.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/x9I3dYz.jpg",
+  "ocr": [
+   23,
+   23,
+   65
+  ],
+  "slot": 23,
+  "folder": "s3",
+  "base": 23,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/023-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/023-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 22.5
+ },
+ {
+  "nick": "Conversation with the Harlequin (IV)",
+  "guid": "e00081",
+  "id": "23c031a1-3708-41b4-8ace-439f73d94fb7",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/ActDeckcd.944834/ConversationwiththeHarlequinIV.e00081.json"
+  ],
+  "face_url": "https://i.imgur.com/RFALUvh.jpg",
+  "back_url": "https://i.imgur.com/SVQDAVy.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/RFALUvh.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/SVQDAVy.jpg",
+  "ocr": [
+   24,
+   24,
+   65
+  ],
+  "slot": 24,
+  "folder": "s3",
+  "base": 24,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/024-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/024-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 26.5
+ },
+ {
+  "nick": "The Ancient Tomb",
+  "guid": "e00082",
+  "id": "1dead08b-c5f9-43be-9b4a-e64bbfe90087",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/ActDeckef.fd7e83/TheAncientTomb.e00082.json"
+  ],
+  "face_url": "https://i.imgur.com/R7kRYnS.jpg",
+  "back_url": "https://i.imgur.com/bfGKOTH.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/R7kRYnS.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/bfGKOTH.jpg",
+  "ocr": [
+   25,
+   25,
+   65
+  ],
+  "slot": 25,
+  "folder": "s3",
+  "base": 25,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/025-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/025-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 22.5
+ },
+ {
+  "nick": "Imprisoning the Darkness",
+  "guid": "e00083",
+  "id": "c675e15e-91ba-40fc-90a4-434b15c8655d",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/ActDeckef.fd7e83/ImprisoningtheDarkness.e00083.json"
+  ],
+  "face_url": "https://i.imgur.com/kTzWNgM.jpg",
+  "back_url": "https://i.imgur.com/eRBsHjs.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/kTzWNgM.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/eRBsHjs.jpg",
+  "ocr": [
+   26,
+   26,
+   65
+  ],
+  "slot": 26,
+  "folder": "s3",
+  "base": 26,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/026-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/026-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 24.5
+ },
+ {
+  "nick": "Roi des Belges",
+  "guid": "e00086",
+  "id": "07a7d25b-816a-4b6d-9280-6a42a99e7d3a",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/RoidesBelges.e00086.json"
+  ],
+  "face_url": "https://i.imgur.com/fumVaC3.jpg",
+  "back_url": "https://i.imgur.com/0sUIMJ8.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/fumVaC3.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/0sUIMJ8.jpg",
+  "ocr": [
+   27,
+   27,
+   65
+  ],
+  "slot": 27,
+  "folder": "s3",
+  "base": 27,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/027-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/027-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 39.5
+ },
+ {
+  "nick": "Banks of the River Congo",
+  "guid": "e00087",
+  "id": "4e022e71-a22e-49e0-8c40-93731e6dfb09",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/BanksoftheRiverCongo.e00087.json"
+  ],
+  "face_url": "https://i.imgur.com/R6jXymz.jpg",
+  "back_url": "https://i.imgur.com/OwkUFn4.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/R6jXymz.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/OwkUFn4.jpg",
+  "ocr": [
+   28,
+   28,
+   65
+  ],
+  "slot": 28,
+  "folder": "s3",
+  "base": 28,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/028-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/028-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.0
+ },
+ {
+  "nick": "Banks of the River Congo",
+  "guid": "e00088",
+  "id": "db68d686-b881-4114-bf57-9493a1249488",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/BanksoftheRiverCongo.e00088.json"
+  ],
+  "face_url": "https://i.imgur.com/q9JXGqz.jpg",
+  "back_url": "https://i.imgur.com/pKWpiBX.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/q9JXGqz.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/pKWpiBX.jpg",
+  "ocr": [
+   29,
+   29,
+   65
+  ],
+  "slot": 29,
+  "folder": "s3",
+  "base": 28,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/028-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/028-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.0
+ },
+ {
+  "nick": "Banks of the River Congo",
+  "guid": "e00089",
+  "id": "323a10fe-512b-49ae-8f88-4b6a03845412",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/BanksoftheRiverCongo.e00089.json"
+  ],
+  "face_url": "https://i.imgur.com/Q7pOd2r.jpg",
+  "back_url": "https://i.imgur.com/qOhD7zq.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Q7pOd2r.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/qOhD7zq.jpg",
+  "ocr": [
+   30,
+   30,
+   65
+  ],
+  "slot": 30,
+  "folder": "s3",
+  "base": 28,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/028-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/028-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.0
+ },
+ {
+  "nick": "Station Pier",
+  "guid": "e0008a",
+  "id": "f9137697-6eac-472d-aae3-8d55119419b0",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Double-sidedlocations.bf29be/StationPier.e0008a.json"
+  ],
+  "face_url": "https://i.imgur.com/rZItzuh.jpg",
+  "back_url": "https://i.imgur.com/aBFHvFj.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/rZItzuh.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/aBFHvFj.jpg",
+  "ocr": [
+   31,
+   31,
+   65
+  ],
+  "slot": 31,
+  "folder": "s3",
+  "base": 31,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/031-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/031-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 36.0
+ },
+ {
+  "nick": "Inner Station",
+  "guid": "e0008b",
+  "id": "6105e397-8693-4eeb-af0d-b5a4502fd13c",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Double-sidedlocations.bf29be/InnerStation.e0008b.json"
+  ],
+  "face_url": "https://i.imgur.com/SnYNaky.jpg",
+  "back_url": "https://i.imgur.com/7ceTAKS.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/SnYNaky.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/7ceTAKS.jpg",
+  "ocr": [
+   32,
+   32,
+   65
+  ],
+  "slot": 32,
+  "folder": "s3",
+  "base": 32,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/032-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/032-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 27.0
+ },
+ {
+  "nick": "Kurtz's House",
+  "guid": "e0008c",
+  "id": "e544aa0e-0bc0-4aab-944a-11004d73475a",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Double-sidedlocations.bf29be/KurtzsHouse.e0008c.json"
+  ],
+  "face_url": "https://i.imgur.com/lwR14C5.jpg",
+  "back_url": "https://i.imgur.com/JuDjBBR.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/lwR14C5.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/JuDjBBR.jpg",
+  "ocr": [
+   33,
+   33,
+   65
+  ],
+  "slot": 33,
+  "folder": "s3",
+  "base": 33,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/033-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/033-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 21.5
+ },
+ {
+  "nick": "Path to Darkness",
+  "guid": "e0008d",
+  "id": "c5e104cc-43f1-4a1b-a70b-b995fb3ef51e",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Double-sidedlocations.bf29be/PathtoDarkness.e0008d.json"
+  ],
+  "face_url": "https://i.imgur.com/2jiDIMC.jpg",
+  "back_url": "https://i.imgur.com/hNOiQMU.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/2jiDIMC.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/hNOiQMU.jpg",
+  "ocr": [
+   34,
+   34,
+   65
+  ],
+  "slot": 34,
+  "folder": "s3",
+  "base": 34,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/034-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/034-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.5
+ },
+ {
+  "nick": "Swampy Ravine",
+  "guid": "e0008e",
+  "id": "68784868-f223-4a43-b8ce-2281b7c59b40",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Single-sidedlocations.9983f2/SwampyRavine.e0008e.json"
+  ],
+  "face_url": "https://i.imgur.com/suzscgP.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/suzscgP.jpg",
+  "en_back": null,
+  "ocr": [
+   35,
+   35,
+   65
+  ],
+  "slot": 35,
+  "folder": "s3",
+  "base": 35,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/035-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 31.0
+ },
+ {
+  "nick": "Primordial Catacombs",
+  "guid": "e0008f",
+  "id": "8720a530-2d2a-41c6-97ab-2754452b3ff5",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Single-sidedlocations.9983f2/PrimordialCatacombs.e0008f.json"
+  ],
+  "face_url": "https://i.imgur.com/BqjCuTL.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/BqjCuTL.jpg",
+  "en_back": null,
+  "ocr": [
+   36,
+   36,
+   65
+  ],
+  "slot": 36,
+  "folder": "s3",
+  "base": 36,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/036-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 30.5
+ },
+ {
+  "nick": "Dark Forest",
+  "guid": "e00090",
+  "id": "bc4e8ced-9bd1-4c53-823a-79f84266da4b",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Single-sidedlocations.9983f2/DarkForest.e00090.json"
+  ],
+  "face_url": "https://i.imgur.com/ofcYQYD.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ofcYQYD.jpg",
+  "en_back": null,
+  "ocr": [
+   37,
+   37,
+   65
+  ],
+  "slot": 37,
+  "folder": "s3",
+  "base": 37,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/037-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 37.5
+ },
+ {
+  "nick": "Unknown Mountains",
+  "guid": "e00091",
+  "id": "51563222-ed68-4e6a-92e3-b06138a246e4",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Single-sidedlocations.9983f2/UnknownMountains.e00091.json"
+  ],
+  "face_url": "https://i.imgur.com/LDMgjlB.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/LDMgjlB.jpg",
+  "en_back": null,
+  "ocr": [
+   38,
+   38,
+   65
+  ],
+  "slot": 38,
+  "folder": "s3",
+  "base": 38,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/038-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 36.0
+ },
+ {
+  "nick": "Macabre Hill",
+  "guid": "e00092",
+  "id": "4a69febc-7c6e-4f49-8151-a3b9fd84ca10",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Single-sidedlocations.9983f2/MacabreHill.e00092.json"
+  ],
+  "face_url": "https://i.imgur.com/mb7Gle9.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/mb7Gle9.jpg",
+  "en_back": null,
+  "ocr": [
+   39,
+   39,
+   65
+  ],
+  "slot": 39,
+  "folder": "s3",
+  "base": 39,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/039-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 40.0
+ },
+ {
+  "nick": "Ancestral Passage",
+  "guid": "e00093",
+  "id": "ebac60df-bcee-4221-b676-0d19e3af4ede",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Single-sidedlocations.9983f2/AncestralPassage.e00093.json"
+  ],
+  "face_url": "https://i.imgur.com/ODs9ETB.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ODs9ETB.jpg",
+  "en_back": null,
+  "ocr": [
+   40,
+   40,
+   65
+  ],
+  "slot": 40,
+  "folder": "s3",
+  "base": 40,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/040-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 28.5
+ },
+ {
+  "nick": "Black Hand Encampment",
+  "guid": "e00094",
+  "id": "9388811c-8aff-41a4-ac2c-ef99d5f2fe93",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Single-sidedlocations.9983f2/BlackHandEncampment.e00094.json"
+  ],
+  "face_url": "https://i.imgur.com/pV0N6CH.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/pV0N6CH.jpg",
+  "en_back": null,
+  "ocr": [
+   41,
+   41,
+   65
+  ],
+  "slot": 41,
+  "folder": "s3",
+  "base": 41,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/041-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 28.5
+ },
+ {
+  "nick": "Unknown High Plateau",
+  "guid": "e00095",
+  "id": "a0debcc6-e309-4938-8bc5-6964112f0746",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Single-sidedlocations.9983f2/UnknownHighPlateau.e00095.json"
+  ],
+  "face_url": "https://i.imgur.com/w5aDmPm.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/w5aDmPm.jpg",
+  "en_back": null,
+  "ocr": [
+   42,
+   42,
+   65
+  ],
+  "slot": 42,
+  "folder": "s3",
+  "base": 42,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/042-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 31.5
+ },
+ {
+  "nick": "The Heart of Darkness",
+  "guid": "e00096",
+  "id": "aa9f9d32-8cec-40c7-98b5-08097320ed0b",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/Double-sidedlocations.bf29be/TheHeartofDarkness.e00096.json"
+  ],
+  "face_url": "https://i.imgur.com/3y1MR2U.jpg",
+  "back_url": "https://i.imgur.com/XIdudzM.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/3y1MR2U.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/XIdudzM.jpg",
+  "ocr": [
+   43,
+   43,
+   65
+  ],
+  "slot": 43,
+  "folder": "s3",
+  "base": 43,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/043-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/043-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 20.0
+ },
+ {
+  "nick": "The Harlequin's Reaction",
+  "guid": "e00097",
+  "id": "704c98f5-9132-4f46-a948-f7cd74eae2c5",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/StoryCards.0a5082/TheHarlequinsReaction.e00097.json"
+  ],
+  "face_url": "https://i.imgur.com/jwLT5ws.jpg",
+  "back_url": "https://i.imgur.com/tBYa4vT.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/jwLT5ws.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/tBYa4vT.jpg",
+  "ocr": [
+   44,
+   44,
+   65
+  ],
+  "slot": 44,
+  "folder": "s3",
+  "base": 44,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/044-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/044-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 27.0
+ },
+ {
+  "nick": "You Attacked Kurtz",
+  "guid": "e00098",
+  "id": "8ce42e5e-877b-4b65-88ec-b57c2864f772",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/StoryCards.0a5082/YouAttackedKurtz.e00098.json"
+  ],
+  "face_url": "https://i.imgur.com/4JTxCGw.jpg",
+  "back_url": "https://i.imgur.com/vkZPHoi.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/4JTxCGw.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/vkZPHoi.jpg",
+  "ocr": [
+   45,
+   45,
+   65
+  ],
+  "slot": 45,
+  "folder": "s3",
+  "base": 45,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/045-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/045-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 18.0
+ },
+ {
+  "nick": "Kurtz's Downfall",
+  "guid": "e00099",
+  "id": "125ddfc4-5e96-4fba-a096-5d65049cb8c6",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/StoryCards.0a5082/KurtzsDownfall.e00099.json"
+  ],
+  "face_url": "https://i.imgur.com/F6lO3SJ.jpg",
+  "back_url": "https://i.imgur.com/QByw6fq.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/F6lO3SJ.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/QByw6fq.jpg",
+  "ocr": [
+   46,
+   46,
+   65
+  ],
+  "slot": 46,
+  "folder": "s3",
+  "base": 46,
+  "how": "ocr",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/046-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/046-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 22.0
+ },
+ {
+  "nick": "The Avatar of Darkness",
+  "guid": "e0009a",
+  "id": "c0d0573d-5097-47f3-8ab8-ab7684d78031",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/StoryCards.0a5082/TheAvatarofDarkness.e0009a.json"
+  ],
+  "face_url": "https://i.imgur.com/mSfZNsF.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/mSfZNsF.jpg",
+  "en_back": null,
+  "ocr": [
+   47,
+   47,
+   65
+  ],
+  "slot": 47,
+  "folder": "s3",
+  "base": 47,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/047-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 31.5
+ },
+ {
+  "nick": "Medicine Woman of the Black Hand",
+  "guid": "e0009b",
+  "id": "9f45a9c6-4283-4107-ab6c-199ce350adb5",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/MedicineWomanoftheBlackHand.e0009b.json"
+  ],
+  "face_url": "https://i.imgur.com/1H7Vv6S.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/1H7Vv6S.jpg",
+  "en_back": null,
+  "ocr": [
+   48,
+   48,
+   65
+  ],
+  "slot": 48,
+  "folder": "s3",
+  "base": 48,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/048-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 40.0
+ },
+ {
+  "nick": "Kurtz's Bodyguard",
+  "guid": "e0009c",
+  "id": "74a9effd-2ac1-4a34-9f2f-3f433b0b6f12",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/KurtzsBodyguard.35a623/KurtzsBodyguard.e0009c.json"
+  ],
+  "face_url": "https://i.imgur.com/SIRQT4y.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/SIRQT4y.jpg",
+  "en_back": null,
+  "ocr": [
+   49,
+   49,
+   65
+  ],
+  "slot": 49,
+  "folder": "s3",
+  "base": 49,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/049-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 14.5
+ },
+ {
+  "nick": "Kurtz's Bodyguard",
+  "guid": "e0009d",
+  "id": "0dc35b25-5a4a-4c11-9893-11a785fdf712",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/KurtzsBodyguard.35a623/KurtzsBodyguard.e0009d.json"
+  ],
+  "face_url": "https://i.imgur.com/IcdIhNp.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/IcdIhNp.jpg",
+  "en_back": null,
+  "ocr": [
+   50,
+   50,
+   65
+  ],
+  "slot": 50,
+  "folder": "s3",
+  "base": 49,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/049-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 14.5
+ },
+ {
+  "nick": "Attacked by the Darkness",
+  "guid": "e0009e",
+  "id": "2d4cfccf-d85c-4e22-9a89-e38e8e439a5a",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/AttackedbytheDarkness.e0009e.json"
+  ],
+  "face_url": "https://i.imgur.com/CJc4yzJ.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/CJc4yzJ.jpg",
+  "en_back": null,
+  "ocr": [
+   51,
+   51,
+   65
+  ],
+  "slot": 51,
+  "folder": "s3",
+  "base": 51,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/051-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 12.0
+ },
+ {
+  "nick": "Attacked by the Darkness",
+  "guid": "e0009f",
+  "id": "88878f54-45b5-481b-a09b-b2e687b17f51",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/AttackedbytheDarkness.e0009f.json"
+  ],
+  "face_url": "https://i.imgur.com/AawRqfe.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/AawRqfe.jpg",
+  "en_back": null,
+  "ocr": [
+   52,
+   52,
+   65
+  ],
+  "slot": 52,
+  "folder": "s3",
+  "base": 51,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/051-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 12.0
+ },
+ {
+  "nick": "Attacked by the Darkness",
+  "guid": "e000a0",
+  "id": "c9c5d1a8-6e66-4d97-ad61-e7e954b2cd0a",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/AttackedbytheDarkness.e000a0.json"
+  ],
+  "face_url": "https://i.imgur.com/HqziQds.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/HqziQds.jpg",
+  "en_back": null,
+  "ocr": [
+   53,
+   53,
+   65
+  ],
+  "slot": 53,
+  "folder": "s3",
+  "base": 51,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/051-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 12.0
+ },
+ {
+  "nick": "The Heart of the Congo",
+  "guid": "e000a1",
+  "id": "1c876298-bf9b-408d-9a09-71d8d2199319",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheHeartoftheCongo.e000a1.json"
+  ],
+  "face_url": "https://i.imgur.com/6gdUK0S.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/6gdUK0S.jpg",
+  "en_back": null,
+  "ocr": [
+   54,
+   54,
+   65
+  ],
+  "slot": 54,
+  "folder": "s3",
+  "base": 54,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/054-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 17.5
+ },
+ {
+  "nick": "The Heart of the Congo",
+  "guid": "e000a2",
+  "id": "529c0989-2cad-4494-a645-663798fe499e",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheHeartoftheCongo.e000a2.json"
+  ],
+  "face_url": "https://i.imgur.com/TZ0U5BJ.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/TZ0U5BJ.jpg",
+  "en_back": null,
+  "ocr": [
+   55,
+   55,
+   65
+  ],
+  "slot": 55,
+  "folder": "s3",
+  "base": 54,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/054-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 17.5
+ },
+ {
+  "nick": "The Heart of the Congo",
+  "guid": "e000a3",
+  "id": "0ef8a061-4bbf-4181-870f-f0ba9c084001",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheHeartoftheCongo.e000a3.json"
+  ],
+  "face_url": "https://i.imgur.com/qzNIxeo.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/qzNIxeo.jpg",
+  "en_back": null,
+  "ocr": [
+   56,
+   56,
+   65
+  ],
+  "slot": 56,
+  "folder": "s3",
+  "base": 54,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/054-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 17.5
+ },
+ {
+  "nick": "The Songs of Distant Land",
+  "guid": "e000a4",
+  "id": "2a192986-c38c-4739-b9c1-8f814e779099",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheSongsofDistantLand.e000a4.json"
+  ],
+  "face_url": "https://i.imgur.com/IhXEkhM.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/IhXEkhM.jpg",
+  "en_back": null,
+  "ocr": [
+   57,
+   57,
+   65
+  ],
+  "slot": 57,
+  "folder": "s3",
+  "base": 57,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/057-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 26.5
+ },
+ {
+  "nick": "The Songs of Distant Land",
+  "guid": "e000a5",
+  "id": "924a8b35-bd28-485d-ad35-4e2841352ca5",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheSongsofDistantLand.e000a5.json"
+  ],
+  "face_url": "https://i.imgur.com/Nkh97Ai.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Nkh97Ai.jpg",
+  "en_back": null,
+  "ocr": [
+   58,
+   58,
+   65
+  ],
+  "slot": 58,
+  "folder": "s3",
+  "base": 57,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/057-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 26.5
+ },
+ {
+  "nick": "The Songs of Distant Land",
+  "guid": "e000a6",
+  "id": "8280ba44-4201-4076-b439-668e77f7d08c",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheSongsofDistantLand.e000a6.json"
+  ],
+  "face_url": "https://i.imgur.com/5mVWrQX.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/5mVWrQX.jpg",
+  "en_back": null,
+  "ocr": [
+   59,
+   59,
+   65
+  ],
+  "slot": 59,
+  "folder": "s3",
+  "base": 57,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/057-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 26.5
+ },
+ {
+  "nick": "The Agony of the Light",
+  "guid": "e000a7",
+  "id": "c6223017-9990-4259-bcfa-bac4ceb5318e",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheAgonyoftheLight.e000a7.json"
+  ],
+  "face_url": "https://i.imgur.com/SLByH8m.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/SLByH8m.jpg",
+  "en_back": null,
+  "ocr": [
+   60,
+   60,
+   65
+  ],
+  "slot": 60,
+  "folder": "s3",
+  "base": 60,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/060-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 36.5
+ },
+ {
+  "nick": "The Agony of the Light",
+  "guid": "e000a8",
+  "id": "4d19dc05-c64a-4a51-b289-be88ca90682c",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheAgonyoftheLight.e000a8.json"
+  ],
+  "face_url": "https://i.imgur.com/EbGUKih.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/EbGUKih.jpg",
+  "en_back": null,
+  "ocr": [
+   61,
+   61,
+   65
+  ],
+  "slot": 61,
+  "folder": "s3",
+  "base": 60,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/060-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 36.5
+ },
+ {
+  "nick": "The Agony of the Light",
+  "guid": "e000a9",
+  "id": "5b1c28be-5be1-4d65-9764-4e793fd0b550",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheAgonyoftheLight.e000a9.json"
+  ],
+  "face_url": "https://i.imgur.com/7duhNqe.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/7duhNqe.jpg",
+  "en_back": null,
+  "ocr": [
+   62,
+   62,
+   65
+  ],
+  "slot": 62,
+  "folder": "s3",
+  "base": 60,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/060-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 36.5
+ },
+ {
+  "nick": "The Harlequin's Journal",
+  "guid": "e000aa",
+  "id": "e7765376-9447-4f78-b6fc-e29e250dbbe2",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/TheHarlequinsJournal.e000aa.json"
+  ],
+  "face_url": "https://i.imgur.com/WyRfJ3U.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/WyRfJ3U.jpg",
+  "en_back": null,
+  "ocr": [
+   63,
+   63,
+   65
+  ],
+  "slot": 63,
+  "folder": "s3",
+  "base": 63,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/063-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 32.0
+ },
+ {
+  "nick": "Winchester .22",
+  "guid": "e000ab",
+  "id": "3d0acef2-1dda-48b5-bae8-7ff731de1afc",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Winchester22.e000ab.json"
+  ],
+  "face_url": "https://i.imgur.com/QPkNpWU.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/QPkNpWU.jpg",
+  "en_back": null,
+  "ocr": [
+   64,
+   64,
+   65
+  ],
+  "slot": 64,
+  "folder": "s3",
+  "base": 64,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/064-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 48.0
+ },
+ {
+  "nick": "Winchester .22",
+  "guid": "e000ac",
+  "id": "eb1a0074-21d5-4afa-9ed7-01def7e0d3a2",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Winchester22.e000ac.json"
+  ],
+  "face_url": "https://i.imgur.com/aBW6x0u.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/aBW6x0u.jpg",
+  "en_back": null,
+  "ocr": [
+   65,
+   65,
+   65
+  ],
+  "slot": 65,
+  "folder": "s3",
+  "base": 64,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/064-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 48.0
+ },
+ {
+  "nick": "Medicine Man of the Black Hand",
+  "guid": "e000af",
+  "id": "73212400-675f-459d-90a4-7ac9b6fee3be",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CultofDarknessEncounterSet.101c3c/MedicineManoftheBlackHand.e000af.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/MedicineManoftheBlackHand.6aaa47/MedicineManoftheBlackHand.e000af.json"
+  ],
+  "face_url": "https://i.imgur.com/9qA3OEg.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/9qA3OEg.jpg",
+  "en_back": null,
+  "ocr": [
+   1,
+   1,
+   8
+  ],
+  "slot": 1,
+  "folder": "ct",
+  "base": 1,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/ct/001-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 45.5
+ },
+ {
+  "nick": "Medicine Man of the Black Hand",
+  "guid": "e000b0",
+  "id": "f66e88f8-f706-44a6-9b5b-f9b55421bd57",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CultofDarknessEncounterSet.101c3c/MedicineManoftheBlackHand.e000b0.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/MedicineManoftheBlackHand.6aaa47/MedicineManoftheBlackHand.e000b0.json"
+  ],
+  "face_url": "https://i.imgur.com/znJixSg.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/znJixSg.jpg",
+  "en_back": null,
+  "ocr": [
+   2,
+   2,
+   8
+  ],
+  "slot": 2,
+  "folder": "ct",
+  "base": 1,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/ct/001-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 45.5
+ },
+ {
+  "nick": "Warrior of the Black Hand",
+  "guid": "e000b1",
+  "id": "c667d87e-4d5e-45b0-bc2b-770d26c756cd",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CultofDarknessEncounterSet.101c3c/WarrioroftheBlackHand.e000b1.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/WarrioroftheBlackHand.af4111/WarrioroftheBlackHand.e000b1.json"
+  ],
+  "face_url": "https://i.imgur.com/xHaOe6L.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/xHaOe6L.jpg",
+  "en_back": null,
+  "ocr": [
+   3,
+   3,
+   8
+  ],
+  "slot": 3,
+  "folder": "ct",
+  "base": 3,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/ct/003-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.0
+ },
+ {
+  "nick": "Warrior of the Black Hand",
+  "guid": "e000b2",
+  "id": "424df2ed-dfe3-4a43-8d36-b1262204bd77",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CultofDarknessEncounterSet.101c3c/WarrioroftheBlackHand.e000b2.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/WarrioroftheBlackHand.af4111/WarrioroftheBlackHand.e000b2.json"
+  ],
+  "face_url": "https://i.imgur.com/u0pLmn8.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/u0pLmn8.jpg",
+  "en_back": null,
+  "ocr": [
+   4,
+   4,
+   8
+  ],
+  "slot": 4,
+  "folder": "ct",
+  "base": 3,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/ct/003-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.0
+ },
+ {
+  "nick": "Warrior of the Black Hand",
+  "guid": "e000b3",
+  "id": "e5d92d6c-7dd2-4eb2-97e9-f15f14bbcba3",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CultofDarknessEncounterSet.101c3c/WarrioroftheBlackHand.e000b3.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/WarrioroftheBlackHand.af4111/WarrioroftheBlackHand.e000b3.json"
+  ],
+  "face_url": "https://i.imgur.com/wd0nDjU.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/wd0nDjU.jpg",
+  "en_back": null,
+  "ocr": [
+   5,
+   5,
+   8
+  ],
+  "slot": 5,
+  "folder": "ct",
+  "base": 3,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/ct/003-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.0
+ },
+ {
+  "nick": "Concealed Archer",
+  "guid": "e000b4",
+  "id": "8383c6a8-5505-422c-8e08-0db501b6bc40",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CultofDarknessEncounterSet.101c3c/ConcealedArcher.e000b4.json",
+   "3-TheAvatarofDarkness.381c0f/ConcealedArcher.e000b4.json"
+  ],
+  "face_url": "https://i.imgur.com/A6LOm2X.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/A6LOm2X.jpg",
+  "en_back": null,
+  "ocr": [
+   6,
+   6,
+   8
+  ],
+  "slot": 6,
+  "folder": "ct",
+  "base": 6,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/ct/006-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 54.5
+ },
+ {
+  "nick": "Concealed Archer",
+  "guid": "e000b5",
+  "id": "5b58e5b3-f430-4667-9fa6-d7ddbd17e167",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CultofDarknessEncounterSet.101c3c/ConcealedArcher.e000b5.json",
+   "3-TheAvatarofDarkness.381c0f/ConcealedArcher.e000b5.json"
+  ],
+  "face_url": "https://i.imgur.com/gDLziFd.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/gDLziFd.jpg",
+  "en_back": null,
+  "ocr": [
+   7,
+   7,
+   8
+  ],
+  "slot": 7,
+  "folder": "ct",
+  "base": 6,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/ct/006-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 54.5
+ },
+ {
+  "nick": "Concealed Archer",
+  "guid": "e000b6",
+  "id": "4dc0fc94-844c-475d-9a6d-b9677104fe76",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/CultofDarknessEncounterSet.101c3c/ConcealedArcher.e000b6.json",
+   "3-TheAvatarofDarkness.381c0f/ConcealedArcher.e000b6.json"
+  ],
+  "face_url": "https://i.imgur.com/41bGtZ6.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/41bGtZ6.jpg",
+  "en_back": null,
+  "ocr": [
+   8,
+   8,
+   8
+  ],
+  "slot": 8,
+  "folder": "ct",
+  "base": 6,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/ct/006-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 54.5
+ },
+ {
+  "nick": "Hippopotamus",
+  "guid": "e000b7",
+  "id": "27bf3a88-465e-4ece-b3dd-79896ec79da9",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/AfrianWildlifeEncounterSet.dd869a/Hippopotamus.e000b7.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/AfricanWildsEncounterSet.6809fe/Hippopotamus.e000b7.json"
+  ],
+  "face_url": "https://i.imgur.com/7wz48iM.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/7wz48iM.jpg",
+  "en_back": null,
+  "ocr": [
+   1,
+   1,
+   8
+  ],
+  "slot": 1,
+  "folder": "w",
+  "base": 1,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/w/001-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.0
+ },
+ {
+  "nick": "Hyenas",
+  "guid": "e000b8",
+  "id": "fc21db58-bbac-4e1d-91ef-84c904c5fa99",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/AfrianWildlifeEncounterSet.dd869a/Hyenas.e000b8.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/AfricanWildsEncounterSet.6809fe/Hyenas.e000b8.json"
+  ],
+  "face_url": "https://i.imgur.com/SINbjGJ.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/SINbjGJ.jpg",
+  "en_back": null,
+  "ocr": [
+   2,
+   2,
+   8
+  ],
+  "slot": 2,
+  "folder": "w",
+  "base": 2,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/w/002-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 34.0
+ },
+ {
+  "nick": "Hyenas",
+  "guid": "e000b9",
+  "id": "d0e67e57-9a53-4f09-9922-d766d07fcf85",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/AfrianWildlifeEncounterSet.dd869a/Hyenas.e000b9.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/AfricanWildsEncounterSet.6809fe/Hyenas.e000b9.json"
+  ],
+  "face_url": "https://i.imgur.com/nqZSqNk.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/nqZSqNk.jpg",
+  "en_back": null,
+  "ocr": [
+   3,
+   3,
+   8
+  ],
+  "slot": 3,
+  "folder": "w",
+  "base": 2,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/w/002-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 34.0
+ },
+ {
+  "nick": "Crocodile",
+  "guid": "e000ba",
+  "id": "dec54c6c-2da0-418b-8c4c-62a3df5bc7c4",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/AfrianWildlifeEncounterSet.dd869a/Crocodile.e000ba.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/AfricanWildsEncounterSet.6809fe/Crocodile.e000ba.json"
+  ],
+  "face_url": "https://i.imgur.com/uYqCIhH.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/uYqCIhH.jpg",
+  "en_back": null,
+  "ocr": [
+   4,
+   4,
+   8
+  ],
+  "slot": 4,
+  "folder": "w",
+  "base": 4,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/w/004-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 41.5
+ },
+ {
+  "nick": "Crocodile",
+  "guid": "e000bb",
+  "id": "6c2cf04c-445f-4772-a1f3-d2809e5af5b0",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/AfrianWildlifeEncounterSet.dd869a/Crocodile.e000bb.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/AfricanWildsEncounterSet.6809fe/Crocodile.e000bb.json"
+  ],
+  "face_url": "https://i.imgur.com/zFShBkN.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/zFShBkN.jpg",
+  "en_back": null,
+  "ocr": [
+   5,
+   5,
+   8
+  ],
+  "slot": 5,
+  "folder": "w",
+  "base": 4,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/w/004-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 41.5
+ },
+ {
+  "nick": "Antelopes",
+  "guid": "e000bc",
+  "id": "dcb5a5d2-7f41-406d-8618-9baed29e0864",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/AfrianWildlifeEncounterSet.dd869a/Antelopes.e000bc.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/AfricanWildsEncounterSet.6809fe/Antelopes.e000bc.json"
+  ],
+  "face_url": "https://i.imgur.com/d3RADAe.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/d3RADAe.jpg",
+  "en_back": null,
+  "ocr": [
+   6,
+   6,
+   8
+  ],
+  "slot": 6,
+  "folder": "w",
+  "base": 6,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/w/006-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.5
+ },
+ {
+  "nick": "Antelopes",
+  "guid": "e000bd",
+  "id": "7bb7c1e2-306f-48e3-b951-5fad761d1858",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/AfrianWildlifeEncounterSet.dd869a/Antelopes.e000bd.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/AfricanWildsEncounterSet.6809fe/Antelopes.e000bd.json"
+  ],
+  "face_url": "https://i.imgur.com/cnDjkCK.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/cnDjkCK.jpg",
+  "en_back": null,
+  "ocr": [
+   7,
+   7,
+   8
+  ],
+  "slot": 7,
+  "folder": "w",
+  "base": 6,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/w/006-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.5
+ },
+ {
+  "nick": "Nightmare",
+  "guid": "e000c7",
+  "id": "ceac07bc-eaa6-4b9f-9b9d-f6bcacec0cf2",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/Nightmare.e000c7.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/Nightmare.e000c7.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/Nightmare.e000c7.json"
+  ],
+  "face_url": "https://i.imgur.com/STisKyu.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/STisKyu.jpg",
+  "en_back": null,
+  "ocr": [
+   9,
+   9,
+   18
+  ],
+  "slot": 9,
+  "folder": "t",
+  "base": 9,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/009-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 19.0
+ },
+ {
+  "nick": "Nightmare",
+  "guid": "e000c8",
+  "id": "5abbe196-6136-45f3-a381-674b8072417f",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/Nightmare.e000c8.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/Nightmare.e000c8.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/Nightmare.e000c8.json"
+  ],
+  "face_url": "https://i.imgur.com/Hv87xEh.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Hv87xEh.jpg",
+  "en_back": null,
+  "ocr": [
+   10,
+   10,
+   18
+  ],
+  "slot": 10,
+  "folder": "t",
+  "base": 9,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/009-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 21.0
+ },
+ {
+  "nick": "Strange Disease",
+  "guid": "e000c9",
+  "id": "6d812a8c-32a1-4622-8e94-f0635ed35d92",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/StrangeDisease.e000c9.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/StrangeDisease.e000c9.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/StrangeDisease.e000c9.json"
+  ],
+  "face_url": "https://i.imgur.com/JWPh8vX.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/JWPh8vX.jpg",
+  "en_back": null,
+  "ocr": [
+   11,
+   11,
+   18
+  ],
+  "slot": 11,
+  "folder": "t",
+  "base": 11,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/011-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 24.0
+ },
+ {
+  "nick": "Strange Disease",
+  "guid": "e000ca",
+  "id": "2413458f-9383-463b-81a1-69e4d1a30988",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/StrangeDisease.e000ca.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/StrangeDisease.e000ca.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/StrangeDisease.e000ca.json"
+  ],
+  "face_url": "https://i.imgur.com/1SfUqEw.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/1SfUqEw.jpg",
+  "en_back": null,
+  "ocr": [
+   12,
+   12,
+   18
+  ],
+  "slot": 12,
+  "folder": "t",
+  "base": 11,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/011-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 24.0
+ },
+ {
+  "nick": "The Darkness Deepens",
+  "guid": "e000cb",
+  "id": "217159c1-5eea-4727-abd9-3ae245cb7998",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/TheDarknessDeepens.e000cb.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/TheDarknessDeepens.e000cb.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheDarknessDeepens.e000cb.json"
+  ],
+  "face_url": "https://i.imgur.com/Gnni0y2.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Gnni0y2.jpg",
+  "en_back": null,
+  "ocr": [
+   13,
+   13,
+   18
+  ],
+  "slot": 13,
+  "folder": "t",
+  "base": 13,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/013-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 10.0
+ },
+ {
+  "nick": "The Darkness Deepens",
+  "guid": "e000cc",
+  "id": "6e737dd6-41a2-4ca2-b72f-b245caf61398",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/TheDarknessDeepens.e000cc.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/TheDarknessDeepens.e000cc.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/TheDarknessDeepens.e000cc.json"
+  ],
+  "face_url": "https://i.imgur.com/OsTaRev.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/OsTaRev.jpg",
+  "en_back": null,
+  "ocr": [
+   14,
+   14,
+   18
+  ],
+  "slot": 14,
+  "folder": "t",
+  "base": 13,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/013-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 10.0
+ },
+ {
+  "nick": "Journey to Darkness",
+  "guid": "e000cd",
+  "id": "6d3374fc-5eba-4634-8142-d425a366b3be",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/JourneytoDarkness.e000cd.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/JourneytoDarkness.e000cd.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/JourneytoDarkness.e000cd.json"
+  ],
+  "face_url": "https://i.imgur.com/9yqAjUY.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/9yqAjUY.jpg",
+  "en_back": null,
+  "ocr": [
+   15,
+   15,
+   18
+  ],
+  "slot": 15,
+  "folder": "t",
+  "base": 15,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/015-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 42.5
+ },
+ {
+  "nick": "Journey to Darkness",
+  "guid": "e000ce",
+  "id": "4e538e70-f089-45c1-addb-b93095015bbb",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/JourneytoDarkness.e000ce.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/JourneytoDarkness.e000ce.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/JourneytoDarkness.e000ce.json"
+  ],
+  "face_url": "https://i.imgur.com/UE9DK2G.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/UE9DK2G.jpg",
+  "en_back": null,
+  "ocr": [
+   16,
+   16,
+   18
+  ],
+  "slot": 16,
+  "folder": "t",
+  "base": 15,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/015-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 42.5
+ },
+ {
+  "nick": "Dark Presence",
+  "guid": "e000cf",
+  "id": "a66b9809-be99-40c2-bb9b-17aa485713e5",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/DarkPresence.e000cf.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/DarkPresence.e000cf.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/DarkPresence.e000cf.json"
+  ],
+  "face_url": "https://i.imgur.com/e3uVYyg.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/e3uVYyg.jpg",
+  "en_back": null,
+  "ocr": [
+   17,
+   17,
+   18
+  ],
+  "slot": 17,
+  "folder": "t",
+  "base": 17,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/017-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.5
+ },
+ {
+  "nick": "Dark Presence",
+  "guid": "e000d0",
+  "id": "d12354a4-ebe3-4663-a49c-adb73a7eff87",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/TheDarknessEncounterSet.719b71/DarkPresence.e000d0.json",
+   "2-TotheHeartofCongo.2e72d2/TheDarknessEncounterSet.a9a04e/DarkPresence.e000d0.json",
+   "3-TheAvatarofDarkness.381c0f/EncounterDeck.fa9a21/DarkPresence.e000d0.json"
+  ],
+  "face_url": "https://i.imgur.com/dIUlxtP.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/dIUlxtP.jpg",
+  "en_back": null,
+  "ocr": [
+   18,
+   18,
+   18
+  ],
+  "slot": 18,
+  "folder": "t",
+  "base": 17,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/017-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 33.5
+ },
+ {
+  "nick": "Congolese Warrior Equipment",
+  "guid": "e000d1",
+  "id": "e40e3ba3-712d-49bb-a633-1f3e1d6e28c8",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/StoryAssets.661f7f/CongoleseWarriorEquipment.e000d1.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CongoleseWarriorEquipment.f66c25/CongoleseWarriorEquipment.e000d1.json"
+  ],
+  "face_url": "https://i.imgur.com/zFFnr4u.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/zFFnr4u.jpg",
+  "en_back": null,
+  "ocr": [
+   1,
+   1,
+   12
+  ],
+  "slot": 1,
+  "folder": "k",
+  "base": 1,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/001-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 31.5
+ },
+ {
+  "nick": "Congolese Warrior Equipment",
+  "guid": "e000d2",
+  "id": "948308b6-9034-4231-a759-e019b27d60f2",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/StoryAssets.661f7f/CongoleseWarriorEquipment.e000d2.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/CongoleseWarriorEquipment.f66c25/CongoleseWarriorEquipment.e000d2.json"
+  ],
+  "face_url": "https://i.imgur.com/FHrFcMo.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/FHrFcMo.jpg",
+  "en_back": null,
+  "ocr": [
+   2,
+   2,
+   12
+  ],
+  "slot": 2,
+  "folder": "k",
+  "base": 1,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/001-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 31.5
+ },
+ {
+  "nick": "Bushfire",
+  "guid": "e000d3",
+  "id": "edc42a7c-494d-480c-821d-87b8cfe77193",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/Bushfire.e000d3.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/Bushfire.e000d3.json",
+   "3-TheAvatarofDarkness.381c0f/LandsoftheCongoEncounterSet-remove4cards.832b13/Bushfire.e000d3.json"
+  ],
+  "face_url": "https://i.imgur.com/GYibfJR.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/GYibfJR.jpg",
+  "en_back": null,
+  "ocr": [
+   3,
+   3,
+   12
+  ],
+  "slot": 3,
+  "folder": "k",
+  "base": 3,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/003-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 49.5
+ },
+ {
+  "nick": "Bushfire",
+  "guid": "e000d4",
+  "id": "f17a75b0-226f-4126-9d26-68f4fe2bbe36",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/Bushfire.e000d4.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/Bushfire.e000d4.json",
+   "3-TheAvatarofDarkness.381c0f/LandsoftheCongoEncounterSet-remove4cards.832b13/Bushfire.e000d4.json"
+  ],
+  "face_url": "https://i.imgur.com/webNXGt.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/webNXGt.jpg",
+  "en_back": null,
+  "ocr": [
+   4,
+   4,
+   12
+  ],
+  "slot": 4,
+  "folder": "k",
+  "base": 3,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/003-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 49.5
+ },
+ {
+  "nick": "Congolese Warrior",
+  "guid": "e000d5",
+  "id": "d15c0bfa-cd6c-4b40-8881-90571449fe70",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/CongoleseWarrior.e000d5.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/CongoleseWarrior.e000d5.json"
+  ],
+  "face_url": "https://i.imgur.com/IwnnxIV.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/IwnnxIV.jpg",
+  "en_back": null,
+  "ocr": [
+   5,
+   5,
+   12
+  ],
+  "slot": 5,
+  "folder": "k",
+  "base": 5,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/005-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 46.5
+ },
+ {
+  "nick": "Congolese Warrior",
+  "guid": "e000d6",
+  "id": "19924fc0-788c-45fd-8728-53be2ae4bdc0",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/CongoleseWarrior.e000d6.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/CongoleseWarrior.e000d6.json"
+  ],
+  "face_url": "https://i.imgur.com/ibq2BE5.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ibq2BE5.jpg",
+  "en_back": null,
+  "ocr": [
+   6,
+   6,
+   12
+  ],
+  "slot": 6,
+  "folder": "k",
+  "base": 5,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/005-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 46.5
+ },
+ {
+  "nick": "Suffocating Heat",
+  "guid": "e000d7",
+  "id": "8a2af9e6-9f14-409b-a248-93376051085e",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/SuffocatingHeat.e000d7.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/SuffocatingHeat.e000d7.json",
+   "3-TheAvatarofDarkness.381c0f/LandsoftheCongoEncounterSet-remove4cards.832b13/SuffocatingHeat.e000d7.json"
+  ],
+  "face_url": "https://i.imgur.com/Ox2ytHK.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Ox2ytHK.jpg",
+  "en_back": null,
+  "ocr": [
+   7,
+   7,
+   12
+  ],
+  "slot": 7,
+  "folder": "k",
+  "base": 7,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/007-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 45.5
+ },
+ {
+  "nick": "Suffocating Heat",
+  "guid": "e000d8",
+  "id": "4fb3f35a-923f-43b8-b0e6-595b3d4a16ce",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/SuffocatingHeat.e000d8.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/SuffocatingHeat.e000d8.json",
+   "3-TheAvatarofDarkness.381c0f/LandsoftheCongoEncounterSet-remove4cards.832b13/SuffocatingHeat.e000d8.json"
+  ],
+  "face_url": "https://i.imgur.com/H9CEClI.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/H9CEClI.jpg",
+  "en_back": null,
+  "ocr": [
+   8,
+   8,
+   12
+  ],
+  "slot": 8,
+  "folder": "k",
+  "base": 7,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/007-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 45.5
+ },
+ {
+  "nick": "Sudden Downpour",
+  "guid": "e000d9",
+  "id": "69cbd306-5067-4dc0-8cdd-b4ef58a26054",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/SuddenDownpour.e000d9.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/SuddenDownpour.e000d9.json",
+   "3-TheAvatarofDarkness.381c0f/LandsoftheCongoEncounterSet-remove4cards.832b13/SuddenDownpour.e000d9.json"
+  ],
+  "face_url": "https://i.imgur.com/00LgF1K.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/00LgF1K.jpg",
+  "en_back": null,
+  "ocr": [
+   9,
+   9,
+   12
+  ],
+  "slot": 9,
+  "folder": "k",
+  "base": 9,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/009-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 35.0
+ },
+ {
+  "nick": "Sudden Downpour",
+  "guid": "e000da",
+  "id": "21dde210-f8ec-4587-8e3f-8e6e821f0451",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/SuddenDownpour.e000da.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/SuddenDownpour.e000da.json",
+   "3-TheAvatarofDarkness.381c0f/LandsoftheCongoEncounterSet-remove4cards.832b13/SuddenDownpour.e000da.json"
+  ],
+  "face_url": "https://i.imgur.com/M13aAYg.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/M13aAYg.jpg",
+  "en_back": null,
+  "ocr": [
+   10,
+   10,
+   12
+  ],
+  "slot": 10,
+  "folder": "k",
+  "base": 9,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/009-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 35.0
+ },
+ {
+  "nick": "Cloud of Mosquitoes",
+  "guid": "e000db",
+  "id": "44b889f6-3139-4285-9c90-34bc7e1aa610",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/CloudofMosquitoes.e000db.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/CloudofMosquitoes.e000db.json",
+   "3-TheAvatarofDarkness.381c0f/LandsoftheCongoEncounterSet-remove4cards.832b13/CloudofMosquitoes.e000db.json"
+  ],
+  "face_url": "https://i.imgur.com/eYBUReO.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/eYBUReO.jpg",
+  "en_back": null,
+  "ocr": [
+   11,
+   11,
+   12
+  ],
+  "slot": 11,
+  "folder": "k",
+  "base": 11,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/011-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 30.0
+ },
+ {
+  "nick": "Cloud of Mosquitoes",
+  "guid": "e000dc",
+  "id": "8dd5763a-3320-42af-9542-31a8fb306593",
+  "files": [
+   "1-AfricaisWatching.ed89b6/EncounterDeck.d2cde7/CloudofMosquitoes.e000dc.json",
+   "2-TotheHeartofCongo.2e72d2/LandsoftheCongoEncounterSet.0e36a5/CloudofMosquitoes.e000dc.json",
+   "3-TheAvatarofDarkness.381c0f/LandsoftheCongoEncounterSet-remove4cards.832b13/CloudofMosquitoes.e000dc.json"
+  ],
+  "face_url": "https://i.imgur.com/NvIfqKn.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/NvIfqKn.jpg",
+  "en_back": null,
+  "ocr": [
+   2,
+   2,
+   12
+  ],
+  "slot": 2,
+  "folder": "k",
+  "base": 11,
+  "how": "ocr",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/k/011-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 30.0
+ },
+ {
+  "nick": "Ask the Right Questions",
+  "guid": "e00003",
+  "id": "a1c2961a-7ced-4faa-a1a4-0bd3f1cf388a",
+  "files": [
+   "AsktheRightQuestions.e00003.json"
+  ],
+  "face_url": "https://i.imgur.com/1dTKnnz.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/1dTKnnz.jpg",
+  "en_back": null,
+  "ocr": null,
+  "slot": 2,
+  "folder": "i",
+  "base": 2,
+  "how": "hash-fill(16)",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/i/002-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 16.5
+ },
+ {
+  "nick": "Scenario",
+  "guid": "e00013",
+  "id": "63ff76b0-5983-4687-b4fe-cf05aa090b17",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Scenario.e00013.json"
+  ],
+  "face_url": "https://i.imgur.com/RprJFdS.jpg",
+  "back_url": "https://i.imgur.com/dfCzDvJ.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/RprJFdS.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/dfCzDvJ.jpg",
+  "ocr": null,
+  "slot": 1,
+  "folder": "s1",
+  "base": 1,
+  "how": "hash-fill(21)",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/001-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s1/001-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 21.0
+ },
+ {
+  "nick": "Scenario",
+  "guid": "e0003b",
+  "id": "b000aeae-8203-4728-b99b-aa12989d1c22",
+  "files": [
+   "2-TotheHeartofCongo.2e72d2/Scenario.e0003b.json"
+  ],
+  "face_url": "https://i.imgur.com/CnQOMGt.jpg",
+  "back_url": "https://i.imgur.com/5Ss0iNR.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/CnQOMGt.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/5Ss0iNR.jpg",
+  "ocr": null,
+  "slot": 1,
+  "folder": "s2",
+  "base": 1,
+  "how": "hash-fill(21)",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/001-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s2/001-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 21.0
+ },
+ {
+  "nick": "Scenario",
+  "guid": "e00085",
+  "id": "6f9cf1f5-8434-4019-b3d8-661654443185",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Scenario.e00085.json"
+  ],
+  "face_url": "https://i.imgur.com/jcqdbPu.jpg",
+  "back_url": "https://i.imgur.com/K5rK2Ph.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/jcqdbPu.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/K5rK2Ph.jpg",
+  "ocr": null,
+  "slot": 1,
+  "folder": "s3",
+  "base": 1,
+  "how": "hash-fill(23)",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/001-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/001-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 23.0
+ },
+ {
+  "nick": "Repel the Archers' Attack",
+  "guid": "e00071",
+  "id": "afc77ccd-e8db-449e-b460-04326f623c23",
+  "files": [
+   "3-TheAvatarofDarkness.381c0f/Act12ab.09dc55/RepeltheArchersAttack.e00071.json"
+  ],
+  "face_url": "https://i.imgur.com/6gzVOk3.jpg",
+  "back_url": "https://i.imgur.com/FeXcHGR.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/6gzVOk3.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/FeXcHGR.jpg",
+  "ocr": null,
+  "slot": 8,
+  "folder": "s3",
+  "base": 8,
+  "how": "hash-fill(24)",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/008-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/s3/008-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 24.5
+ },
+ {
+  "nick": "Lion",
+  "guid": "e000be",
+  "id": "b0ec41b4-f68b-4b19-ba5a-208c1af540b3",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/AfrianWildlifeEncounterSet.dd869a/Lion.e000be.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/AfricanWildsEncounterSet.6809fe/Lion.e000be.json"
+  ],
+  "face_url": "https://i.imgur.com/CXSBLCb.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/CXSBLCb.jpg",
+  "en_back": null,
+  "ocr": null,
+  "slot": 8,
+  "folder": "w",
+  "base": 8,
+  "how": "hash-fill(28)",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/w/008-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 28.5
+ },
+ {
+  "nick": "Julian Herbert",
+  "guid": "e00001",
+  "id": "Z5254",
+  "files": [
+   "JulianHerbert.e00001.json"
+  ],
+  "face_url": "https://i.imgur.com/4C9vxaF.jpg",
+  "back_url": "https://i.imgur.com/d0E0wBx.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/4C9vxaF.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/d0E0wBx.jpg",
+  "ocr": null,
+  "slot": 1,
+  "folder": "i",
+  "base": 1,
+  "how": "hash-fill(36)",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/i/001-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/i/001-card-b.webp",
+  "swapped": false,
+  "rot_face": 90,
+  "rot_back": 90,
+  "dist_face": 35.5
+ },
+ {
+  "nick": "Submerged by the Darkness",
+  "guid": "e000c3",
+  "id": "f78498c7-330b-419f-9893-4443f088c852",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c3.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c3.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c3.json"
+  ],
+  "face_url": "https://i.imgur.com/BIWdxy2.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/BIWdxy2.jpg",
+  "en_back": null,
+  "ocr": null,
+  "slot": 5,
+  "folder": "t",
+  "base": 5,
+  "how": "hash-fill(41)",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/005-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 41.0
+ },
+ {
+  "nick": "Submerged by the Darkness",
+  "guid": "e000c4",
+  "id": "d8aa5d90-1945-4ae3-a22a-2f1529c6549f",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c4.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c4.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c4.json"
+  ],
+  "face_url": "https://i.imgur.com/Xi5mqbH.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/Xi5mqbH.jpg",
+  "en_back": null,
+  "ocr": null,
+  "slot": 5,
+  "folder": "t",
+  "base": 5,
+  "how": "hash-fill(41)",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/005-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 41.0
+ },
+ {
+  "nick": "Submerged by the Darkness",
+  "guid": "e000c5",
+  "id": "83743c14-c79d-4109-9ca7-99ea4d65f68c",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c5.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c5.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c5.json"
+  ],
+  "face_url": "https://i.imgur.com/VFf92gS.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/VFf92gS.jpg",
+  "en_back": null,
+  "ocr": null,
+  "slot": 5,
+  "folder": "t",
+  "base": 5,
+  "how": "hash-fill(41)",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/005-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 41.0
+ },
+ {
+  "nick": "Submerged by the Darkness",
+  "guid": "e000c6",
+  "id": "65e6f93e-5526-4878-9e9a-e4e295953bbb",
+  "files": [
+   "1-AfricaisWatching.ed89b6/Set-aside.7a167a/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c6.json",
+   "2-TotheHeartofCongo.2e72d2/Set-aside.2c8c9d/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c6.json",
+   "3-TheAvatarofDarkness.381c0f/Set-aside.e14393/SubmergedbyDarknessWeaknesses.eee64c/SubmergedbytheDarkness.e000c6.json"
+  ],
+  "face_url": "https://i.imgur.com/ZEJUfXL.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/ZEJUfXL.jpg",
+  "en_back": null,
+  "ocr": [
+   3,
+   3,
+   18
+  ],
+  "slot": 5,
+  "folder": "t",
+  "base": 5,
+  "how": "hash-fill(41)",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/t/005-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 41.0
+ },
+ {
+  "nick": "Julian Herbert",
+  "guid": "e00005",
+  "id": "Z5254-m",
+  "files": [
+   "JulianHerbert.e00005.json"
+  ],
+  "face_url": "https://i.imgur.com/GEOLcOI.jpg",
+  "back_url": "https://i.imgur.com/SPgi0eS.jpg",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/GEOLcOI.jpg",
+  "en_back": "${TRANSLATION}/projects/heart-of-darkness/english/SPgi0eS.jpg",
+  "ocr": null,
+  "slot": 0,
+  "folder": "i",
+  "base": 0,
+  "how": "hash-fill(58)",
+  "back_how": "base",
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/i/000-card-a.webp",
+  "ru_back": "${SCED_RUSSIAN_ASSETS}/hod/c/i/000-card-b.webp",
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 58.0
+ },
+ {
+  "nick": "Questions Without Answers",
+  "guid": "e00004",
+  "id": "5a862b5e-e6aa-4299-a6da-d0f1c720a5b2",
+  "files": [
+   "QuestionsWithoutAnswers.e00004.json"
+  ],
+  "face_url": "https://i.imgur.com/xpX0XZo.jpg",
+  "back_url": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+  "en_face": "${TRANSLATION}/projects/heart-of-darkness/english/xpX0XZo.jpg",
+  "en_back": null,
+  "ocr": null,
+  "slot": 3,
+  "folder": "i",
+  "base": 3,
+  "how": "hash-fill(58)",
+  "back_how": null,
+  "ru_face": "${SCED_RUSSIAN_ASSETS}/hod/c/i/003-card-a.webp",
+  "ru_back": null,
+  "swapped": false,
+  "rot_face": 0,
+  "rot_back": 0,
+  "dist_face": 58.5
+ }
+]

@@ -1,0 +1,11 @@
+# Core comparison app and image utilities
+Pillow>=10
+ImageHash>=4.3
+requests>=2.31
+nicegui>=3,<5
+# Campaign matching/OCR
+numpy>=1.26
+scipy>=1.11
+pytesseract>=0.3.13
+# Tesseract itself is a separate system dependency; set TESSERACT_CMD if needed.
+# Optional native GUI: pip install pywebview

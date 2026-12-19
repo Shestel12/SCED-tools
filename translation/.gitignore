@@ -1,0 +1,14 @@
+# Machine settings, caches, reports and raw artwork are not project history.
+.local/
+.venv/
+__pycache__/
+*.pyc
+*.local.json
+projects/**/english/
+projects/**/english_cache*/
+projects/**/sheets/
+projects/**/russian_originals/
+projects/**/*cache*.json
+projects/**/review_*.jpg
+projects/**/translation_issues.*
+projects/**/*_matches.txt
